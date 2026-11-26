@@ -5863,28 +5863,6 @@
         "id": 533
     },
     {
-        "Titulo": "Interior Graphic and Design Standars.",
-        "Autor": "Reznikoff.",
-        "ISBN": "0-8230-7298-3",
-        "Materia": "Perspective.",
-        "Año": "1986",
-        "Editorial": "Whitney.",
-        "LCC": "NA 2708 R49",
-        "Ubicacion": "(36.5, 1) Estanteria 3 Repisa N",
-        "id": 534
-    },
-    {
-        "Titulo": "Paver Project Designs for Amazing Outdoor Environment.",
-        "Autor": "Melissa Cardona.",
-        "ISBN": "0-7643-2345-8",
-        "Materia": "Áreas Peatonales.",
-        "Año": "2006",
-        "Editorial": "Schiffer.",
-        "LCC": "NA 7125 C37 2006",
-        "Ubicacion": "(46.7, 5) Estanteria 4 Repisa N",
-        "id": 535
-    },
-    {
         "Titulo": "Historia de la Arquitectura.",
         "Autor": "Banister Fletcher.",
         "ISBN": "968-18-5659-7",
@@ -5893,7 +5871,7 @@
         "Editorial": "LIMUSA.",
         "LCC": "NA 200 F63 2005 V.1",
         "Ubicacion": "(37, 4)  Estantería 3 Repisa L-N",
-        "id": 536
+        "id": 534
     },
     {
         "Titulo": "Historia de la Arquitectura.",
@@ -5904,7 +5882,7 @@
         "Editorial": "LIMUSA",
         "LCC": "NA 200 F63 2005 V.2",
         "Ubicacion": "(37.3, 4)  Estantería 3 Repisa L-N",
-        "id": 537
+        "id": 535
     },
     {
         "Titulo": "Historia de la Arquitectura.",
@@ -5915,7 +5893,7 @@
         "Editorial": "LIMUSA",
         "LCC": "NA 200 F63 2005 V.3",
         "Ubicacion": "(37.5, 4) Estantería 3 Repisa L-N",
-        "id": 538
+        "id": 536
     },
     {
         "Titulo": "Historia de la Arquitectura.",
@@ -5926,7 +5904,7 @@
         "Editorial": "LIMUSA",
         "LCC": "NA 200  F63 2005 V.4",
         "Ubicacion": "(38, 4) Estantería 3 Repisa L-N",
-        "id": 539
+        "id": 537
     },
     {
         "Titulo": "A History of Architecture.",
@@ -5937,7 +5915,7 @@
         "Editorial": "Oxford University Press, Inc.",
         "LCC": "NA 200 K65",
         "Ubicacion": "(38.5, 4) Estantería 3 Repisa L-N",
-        "id": 540
+        "id": 538
     },
     {
         "Titulo": "Maravillas de la Arquitectura.",
@@ -5948,7 +5926,7 @@
         "Editorial": "OCEANO",
         "LCC": "NA 200 M37 2004",
         "Ubicacion": "(39, 4) Estantería 3 Repisa L-N",
-        "id": 541
+        "id": 539
     },
     {
         "Titulo": "Sintesis de los Estilos Arquitectónicos.",
@@ -5959,7 +5937,7 @@
         "Editorial": "CEAC.",
         "LCC": "NA 203 P84",
         "Ubicacion": "(39.2, 4) Estantería 3 Repisa L-N",
-        "id": 542
+        "id": 540
     },
     {
         "Titulo": "Architecture Styles.",
@@ -5970,7 +5948,7 @@
         "Editorial": "Thunder Bay.",
         "LCC": "NA 204 T39 2006",
         "Ubicacion": "(39.5, 4) Estantería 3 Repisa L-N",
-        "id": 543
+        "id": 541
     },
     {
         "Titulo": "Classical Architecture.",
@@ -5981,7 +5959,7 @@
         "Editorial": "Harry N. Abrams, Inc., Publishers.",
         "LCC": "NA 260 A26",
         "Ubicacion": "(40, 4) Estantería 3 Repisa L-N",
-        "id": 544
+        "id": 542
     },
     {
         "Titulo": "Roof Architecture + Design.",
@@ -5992,7 +5970,7 @@
         "Editorial": "Braun",
         "LCC": "NA 301 R68 2012",
         "Ubicacion": "(40.6, 4) Estantería 3 Repisa L-N",
-        "id": 545
+        "id": 543
     },
     {
         "Titulo": "La Alhambra y el Generalife.",
@@ -6003,7 +5981,7 @@
         "Editorial": "Ediciones Miguel Sánchez.",
         "LCC": "NA 387 A45 2001",
         "Ubicacion": "(41, 4) Estantería 3 Repisa L-N",
-        "id": 546
+        "id": 544
     },
     {
         "Titulo": "Historia de la Arquitectura del siglo XX.",
@@ -6014,7 +5992,7 @@
         "Editorial": "Konemann.",
         "LCC": "NA 680 D45 1999",
         "Ubicacion": "(41.3, 4) Estantería 3 Repisa L-N",
-        "id": 547
+        "id": 545
     },
     {
         "Titulo": "Architect, verb.",
@@ -6025,7 +6003,7 @@
         "Editorial": "Verso London New York.",
         "LCC": "NA 680 G73 2023",
         "Ubicacion": "(41.5, 4) Estantería 3 Repisa L-N",
-        "id": 548
+        "id": 546
     },
     {
         "Titulo": "Architecture Today.",
@@ -6036,7 +6014,7 @@
         "Editorial": "Harry N. Abrams, Inc., Publishers, New York.",
         "LCC": "NA 680 J448",
         "Ubicacion": "(42, 4) Estantería 3 Repisa L-N",
-        "id": 549
+        "id": 547
     },
     {
         "Titulo": "The Language of Post-Modern Architecture.",
@@ -6047,7 +6025,7 @@
         "Editorial": "Rizzoli.",
         "LCC": "NA 680 J457",
         "Ubicacion": "(42.5, 4) Estantería 3 Repisa L-N",
-        "id": 550
+        "id": 548
     },
     {
         "Titulo": "Architects of the New Millenium.",
@@ -6058,7 +6036,7 @@
         "Editorial": "The Images Publishing Group Pty Ltd.",
         "LCC": "NA 680 I43 2000",
         "Ubicacion": "(28.5, 3) Estantería 3 Repisa N",
-        "id": 551
+        "id": 549
     },
     {
         "Titulo": "Drawing for Architecture.",
@@ -6069,7 +6047,7 @@
         "Editorial": "The MIT Press",
         "LCC": "NA 680 K683 2009",
         "Ubicacion": "(29, 3) Estantería 3 Repisa N",
-        "id": 552
+        "id": 550
     },
     {
         "Titulo": "Drawing for Architecture.",
@@ -6080,7 +6058,7 @@
         "Editorial": "The MIT Press.",
         "LCC": "NA 680 K683 2009",
         "Ubicacion": "(29.5, 3) Estantería 3 Repisa N",
-        "id": 553
+        "id": 551
     },
     {
         "Titulo": "Arquitectura Moderna de la A a la Z (A a la L)",
@@ -6091,7 +6069,7 @@
         "Editorial": "TASCHEN.",
         "LCC": "NA 680 T37 V.1 2007",
         "Ubicacion": "(30, 3) Estantería 3 Repisa N",
-        "id": 554
+        "id": 552
     },
     {
         "Titulo": "Arquitectura Moderna de la A a la Z (M a la Z).",
@@ -6102,7 +6080,7 @@
         "Editorial": "TASCHEN.",
         "LCC": "NA 680 T37 V.2 2007",
         "Ubicacion": "(30.5, 3) Estantería 3 Repisa N",
-        "id": 555
+        "id": 553
     },
     {
         "Titulo": "1000 Architectural Details.",
@@ -6113,7 +6091,7 @@
         "Editorial": "Firefly Book.",
         "LCC": "NA 687 V528 2010",
         "Ubicacion": "(31.3, 3) Estantería 3 Repisa N",
-        "id": 556
+        "id": 554
     },
     {
         "Titulo": "Practice of Architecture.",
@@ -6124,7 +6102,7 @@
         "Editorial": "Da Capo Press",
         "LCC": "NA 710 B46",
         "Ubicacion": "(31.5, 3) Estantería 3 Repisa N",
-        "id": 557
+        "id": 555
     },
     {
         "Titulo": "New Classicism.",
@@ -6135,7 +6113,7 @@
         "Editorial": "Rizzoli",
         "LCC": "NA 682 P67 N49",
         "Ubicacion": "(31, 3) Estantería 3 Repisa N",
-        "id": 558
+        "id": 556
     },
     {
         "Titulo": "Details , Technology, and Form.",
@@ -6146,7 +6124,7 @@
         "Editorial": "Princeton Architectural Press.",
         "LCC": "NA 712.7 D48 2012",
         "Ubicacion": "1: (Libro en biblioteca CDMX -Proyecto MAZARIT) 2:(31.7, 3)",
-        "id": 559
+        "id": 557
     },
     {
         "Titulo": "Details in Process.",
@@ -6157,7 +6135,7 @@
         "Editorial": "Princeton Architectural Press",
         "LCC": "NA 712.7 K55 2008",
         "Ubicacion": "1: (Oficina D-3) 2: (31.9, 3)",
-        "id": 560
+        "id": 558
     },
     {
         "Titulo": "Chicago Apartaments.",
@@ -6168,7 +6146,7 @@
         "Editorial": "Acanthus Press.",
         "LCC": "NA 735 C4 H37 2004",
         "Ubicacion": "(32, 3) Estantería 3 Repisa N",
-        "id": 561
+        "id": 559
     },
     {
         "Titulo": "Learning from Las Vegas.",
@@ -6179,7 +6157,7 @@
         "Editorial": "The MIT Press.",
         "LCC": "NA 735 L3 V4 1977",
         "Ubicacion": "(32.5, 3) Estantería 3 Repisa N",
-        "id": 562
+        "id": 560
     },
     {
         "Titulo": "The Chicago Architecture Anual 1987",
@@ -6190,7 +6168,7 @@
         "Editorial": "Moore Landscapes, Inc.",
         "LCC": "NA 735 M48 1987",
         "Ubicacion": "(32.6, 3) Estantería 3 Repisa N",
-        "id": 563
+        "id": 561
     },
     {
         "Titulo": "Pure California.",
@@ -6201,7 +6179,7 @@
         "Editorial": "Bassenian / Lagoni Architects.",
         "LCC": "NA 737 B37 2004",
         "Ubicacion": "(32.9, 3) Estantería 3 Repisa N",
-        "id": 564
+        "id": 562
     },
     {
         "Titulo": "Marcell Breuer.",
@@ -6212,7 +6190,7 @@
         "Editorial": "Sun and Shadow.",
         "LCC": "NA 737 B68 B56",
         "Ubicacion": "(33, 3) Estantería 3 Repisa N",
-        "id": 565
+        "id": 563
     },
     {
         "Titulo": "The Essential.",
@@ -6223,7 +6201,7 @@
         "Editorial": "Barnes & Noble.",
         "LCC": "NA 737 G44 2001",
         "Ubicacion": "(33.2, 3) Estantería 3 Repisa N",
-        "id": 566
+        "id": 564
     },
     {
         "Titulo": "Michael Graves.",
@@ -6234,7 +6212,7 @@
         "Editorial": "Rizzoli.",
         "LCC": "NA 737 G73 2003",
         "Ubicacion": "(33.5, 3) Estantería 3 Repisa N",
-        "id": 567
+        "id": 565
     },
     {
         "Titulo": "The Master Architect Series V: HKS Selected and Current Works.",
@@ -6245,7 +6223,7 @@
         "Editorial": "HKS. Inc.",
         "LCC": "NA 737 H5A4 2001",
         "Ubicacion": "1: (Oficina D-3) Estantería 3 Repisa N,  2: (34, 3)",
-        "id": 568
+        "id": 566
     },
     {
         "Titulo": "Louis Sullivan: His life & work.",
@@ -6256,7 +6234,7 @@
         "Editorial": "The University of Chicago Press.",
         "LCC": "NA 737 S9 T9",
         "Ubicacion": "(34.5, 3) Estantería 3 Repisa N",
-        "id": 569
+        "id": 567
     },
     {
         "Titulo": "The American Houses of Robert A.M. Strern.",
@@ -6267,7 +6245,7 @@
         "Editorial": "Rizzoli.",
         "LCC": "NA 737 S64 A4",
         "Ubicacion": "(35, 3) Estantería 3 Repisa N",
-        "id": 570
+        "id": 568
     },
     {
         "Titulo": "Robert A.M. Stern: Building and Projects 1999-20003.",
@@ -6278,7 +6256,7 @@
         "Editorial": "The Monacelli Press.",
         "LCC": "NA 737 S64 A4 2003",
         "Ubicacion": "(35.5, 3) Estantería 3 Repisa N",
-        "id": 571
+        "id": 569
     },
     {
         "Titulo": "Frank Lloyd Wright, his life and his architecture.",
@@ -6289,7 +6267,7 @@
         "Editorial": "John Wiley & Sons, Inc.",
         "LCC": "NA 737 W7 T95",
         "Ubicacion": "(36, 3) Estantería 3 Repisa N",
-        "id": 572
+        "id": 570
     },
     {
         "Titulo": "Designing the world´s best Resorts.",
@@ -6300,7 +6278,7 @@
         "Editorial": "images publishing.",
         "LCC": "NA 737 W56 2001",
         "Ubicacion": "(36.5, 3) Estantería 3 Repisa N",
-        "id": 573
+        "id": 571
     },
     {
         "Titulo": "Espacios, Color y Formas en la Arquitectura, Guadalajara 1910-1942.",
@@ -6311,7 +6289,7 @@
         "Editorial": "Universidad de Guadalajara.",
         "LCC": "NA 757 G8 O53",
         "Ubicacion": "(37, 3) Estantería 3 Repisa N",
-        "id": 574
+        "id": 572
     },
     {
         "Titulo": "Ricardo Lecorreta: Tradición y Modernidad.",
@@ -6322,7 +6300,7 @@
         "Editorial": "Universidad Nacional Autonoma de Mexico.",
         "LCC": "NA 759 L44",
         "Ubicacion": "(37.2, 3) Estantería 3 Repisa N",
-        "id": 575
+        "id": 573
     },
     {
         "Titulo": "Carribbean Style.",
@@ -6333,7 +6311,7 @@
         "Editorial": "Clarkson N. Potter, Inc. / Publishers.",
         "LCC": "NA 791 C37",
         "Ubicacion": "(37.5, 3) Estantería 3 Repisa N",
-        "id": 576
+        "id": 574
     },
     {
         "Titulo": "Breve Historia de la arquitectura.",
@@ -6344,7 +6322,7 @@
         "Editorial": "Diana.",
         "LCC": "NA 950 R63 2006",
         "Ubicacion": "(38, 3) Estantería 3 Repisa N",
-        "id": 577
+        "id": 575
     },
     {
         "Titulo": "Mallorca, Cultura y Placer.",
@@ -6355,7 +6333,7 @@
         "Editorial": "Konemann",
         "LCC": "NA 958 R36 2000",
         "Ubicacion": "(38.5, 3) Estantería 3 Repisa N",
-        "id": 578
+        "id": 576
     },
     {
         "Titulo": "Catalogue Foster and Partners.",
@@ -6366,7 +6344,7 @@
         "Editorial": "Prestsel.",
         "LCC": "NA 997 F65 A4 2005",
         "Ubicacion": "(38.8, 3) Estantería 3 Repisa N",
-        "id": 579
+        "id": 577
     },
     {
         "Titulo": "Mackintosh Architecture.",
@@ -6377,7 +6355,7 @@
         "Editorial": "Academy Editions / St. Martin´s Press.",
         "LCC": "NA 997 M3 A4",
         "Ubicacion": "(38.9, 3) Estantería 3 Repisa N",
-        "id": 580
+        "id": 578
     },
     {
         "Titulo": "Libreros y Bibliotecas.",
@@ -6388,7 +6366,7 @@
         "Editorial": "AM Editors.",
         "LCC": "NA 1055 H37 2012",
         "Ubicacion": "(39, 3) Estantería 3 Repisa N",
-        "id": 581
+        "id": 579
     },
     {
         "Titulo": "El Dibujo de los Arquitectos.",
@@ -6399,7 +6377,7 @@
         "Editorial": "GG",
         "LCC": "NA 1008 J3 A442",
         "Ubicacion": "(39.2, 3) Estantería 3 Repisa N",
-        "id": 582
+        "id": 580
     },
     {
         "Titulo": "Mies van der Rohe.",
@@ -6410,7 +6388,7 @@
         "Editorial": "Estudio paperback.",
         "LCC": "NA 1088 M65 B573",
         "Ubicacion": "(39.5, 3) Estantería 3 Repisa N",
-        "id": 583
+        "id": 581
     },
     {
         "Titulo": "The Architecture of the Italian Renaissange.",
@@ -6421,7 +6399,7 @@
         "Editorial": "The University of Chicago Press.",
         "LCC": "NA 1115 B8",
         "Ubicacion": "(40, 3) Estantería 3 Repisa N",
-        "id": 584
+        "id": 582
     },
     {
         "Titulo": "S, M, L, XL.",
@@ -6432,7 +6410,7 @@
         "Editorial": "pendiente",
         "LCC": "NA 1152 K65 1995",
         "Ubicacion": "1: (Oficina D-3) Estantería 3 Repisa N, 2: (40.3, 3)",
-        "id": 585
+        "id": 583
     },
     {
         "Titulo": "Luces de un Jardín.",
@@ -6443,7 +6421,7 @@
         "Editorial": "arguval.",
         "LCC": "NA 1311 M35",
         "Ubicacion": "(40.5, 3) Estantería 3 Repisa N",
-        "id": 586
+        "id": 584
     },
     {
         "Titulo": "Genios de la Arquitectura Calatrava.",
@@ -6454,7 +6432,7 @@
         "Editorial": "susaeta.",
         "LCC": "NA 1313 C35 2005",
         "Ubicacion": "(41, 3) Estantería 3 Repisa N",
-        "id": 587
+        "id": 585
     },
     {
         "Titulo": "Calatrava.",
@@ -6465,7 +6443,7 @@
         "Editorial": "TASCHEN..",
         "LCC": "NA1313 C3 J63 2007",
         "Ubicacion": "(41.2, 3) Estantería 3 Repisa N",
-        "id": 588
+        "id": 586
     },
     {
         "Titulo": "Alvar Aalton.",
@@ -6476,7 +6454,7 @@
         "Editorial": "GG",
         "LCC": "NA 1455 F53 A218",
         "Ubicacion": "(41.5, 3) Estantería 3 Repisa N",
-        "id": 589
+        "id": 587
     },
     {
         "Titulo": "The New Sri Lankan House.",
@@ -6487,7 +6465,7 @@
         "Editorial": "Laurence King.",
         "LCC": "NA 1519.5 P69 2015",
         "Ubicacion": "(42, 3) Estantería 3 Repisa N",
-        "id": 590
+        "id": 588
     },
     {
         "Titulo": "Architecture for Islamic Societies Today.",
@@ -6498,7 +6476,7 @@
         "Editorial": "Academy Editons.",
         "LCC": "NA 1585 S74",
         "Ubicacion": "(42.3, 3) Estantería 3 Repisa N",
-        "id": 591
+        "id": 589
     },
     {
         "Titulo": "...Así que quieres ser arquitecto.",
@@ -6509,7 +6487,7 @@
         "Editorial": "LIMUSA.",
         "LCC": "NA 1995",
         "Ubicacion": "(42.5, 3) Estantería 3 Repisa N",
-        "id": 592
+        "id": 590
     },
     {
         "Titulo": "Down Detour Road.",
@@ -6520,7 +6498,7 @@
         "Editorial": "The MIT Press.",
         "LCC": "NA 1995 C42 2010",
         "Ubicacion": "(28.5, 2) Estantería 3 Repisa N",
-        "id": 593
+        "id": 591
     },
     {
         "Titulo": "Compesation at U.S. Architecture Firms.",
@@ -6531,7 +6509,7 @@
         "Editorial": "The American Institute of Architects.",
         "LCC": "NA 1996 A44 1996",
         "Ubicacion": "(28.6, 2) Estantería 3 Repisa N",
-        "id": 594
+        "id": 592
     },
     {
         "Titulo": "Projecto Management for the Design Professional.",
@@ -6542,7 +6520,7 @@
         "Editorial": "Whitney Library of Design.",
         "LCC": "NA 1996 B84",
         "Ubicacion": "(29, 2) Estantería 3 Repisa N",
-        "id": 595
+        "id": 593
     },
     {
         "Titulo": "Project Management.",
@@ -6553,7 +6531,7 @@
         "Editorial": "GG",
         "LCC": "NA 1996 B84 2002",
         "Ubicacion": "(29.2, 2) Estantería 3 Repisa N",
-        "id": 596
+        "id": 594
     },
     {
         "Titulo": "BIM and Integrated Design.",
@@ -6564,7 +6542,7 @@
         "Editorial": "John Wiley & Sons, Inc.",
         "LCC": "NA 1996 D475 2011",
         "Ubicacion": "(29.4, 2) Estantería 3 Repisa N",
-        "id": 597
+        "id": 595
     },
     {
         "Titulo": "Arquitecto y Profesión Vol.2 Cómo dirigir a las personas y organizar el estudio.",
@@ -6575,7 +6553,7 @@
         "Editorial": "GG",
         "LCC": "NA 1996 G37 2007",
         "Ubicacion": "(29.5, 2) Estanteria 3 Repisa N",
-        "id": 598
+        "id": 596
     },
     {
         "Titulo": "Architectural Practice A Critical View.",
@@ -6586,7 +6564,7 @@
         "Editorial": "Princenton Architectural Press.",
         "LCC": "NA 1996 G86",
         "Ubicacion": "(29.6, 2) Estantería 3 Repisa N",
-        "id": 599
+        "id": 597
     },
     {
         "Titulo": "Public Relations fot the Design Professional.",
@@ -6597,7 +6575,7 @@
         "Editorial": "McGraw-Hill.",
         "LCC": "NA 1996 J665",
         "Ubicacion": "(30, 2) Estantería 3 Repisa N",
-        "id": 600
+        "id": 598
     },
     {
         "Titulo": "The Design Process.",
@@ -6608,7 +6586,7 @@
         "Editorial": "Whitney Library of Design.",
         "LCC": "NA 1996 S56",
         "Ubicacion": "(30.5, 2) Estantería 3 Repisa N",
-        "id": 601
+        "id": 599
     },
     {
         "Titulo": "101 Things I Learned in Architecture School.",
@@ -6619,7 +6597,7 @@
         "Editorial": "The MIT Press.",
         "LCC": "NA 2000 F74 2007",
         "Ubicacion": "(30.7,2) Estantería 3 Repisa N",
-        "id": 602
+        "id": 600
     },
     {
         "Titulo": "Case Study Houses.",
@@ -6630,7 +6608,7 @@
         "Editorial": "TASCHEN.",
         "LCC": "NA 2051 2005",
         "Ubicacion": "(31, 2) Estantería 3 Repisa N",
-        "id": 603
+        "id": 601
     },
     {
         "Titulo": "The Timeless Way of Building.",
@@ -6641,7 +6619,7 @@
         "Editorial": "Oxford University Press.",
         "LCC": "NA 2500 A45 1979",
         "Ubicacion": "(31.5, 2) Estantería 3 Repisa N",
-        "id": 604
+        "id": 602
     },
     {
         "Titulo": "Architectural Signing and Graphics.",
@@ -6652,7 +6630,7 @@
         "Editorial": "Whitney Library Books.",
         "LCC": "NA 2500 F63",
         "Ubicacion": "(32, 2) Estantería 3 Repisa N",
-        "id": 605
+        "id": 603
     },
     {
         "Titulo": "Oficio de Arquitectura.",
@@ -6663,7 +6641,7 @@
         "Editorial": "editorial concepto, s.a.",
         "LCC": "NA 2510 D43",
         "Ubicacion": "(32.5, 2) Estantería 3 Repisa N",
-        "id": 606
+        "id": 604
     },
     {
         "Titulo": "Architecture the natural and the madmade .",
@@ -6674,7 +6652,7 @@
         "Editorial": "ST. Martin´s Press.",
         "LCC": "NA 2520 S37",
         "Ubicacion": "(33, 2) Estantería 3 Repisa N",
-        "id": 607
+        "id": 605
     },
     {
         "Titulo": "Arquitectura y Desarrollo de Proyectos.",
@@ -6685,7 +6663,7 @@
         "Editorial": "Pendiente",
         "LCC": "NA 2540 B35 2005",
         "Ubicacion": "1:(Oficina D-3) Estantería 3 Repisa N, 2: (33.2, 2)",
-        "id": 608
+        "id": 606
     },
     {
         "Titulo": "The Architecture of Happiness.",
@@ -6696,7 +6674,7 @@
         "Editorial": "Vintage Books.",
         "LCC": "NA 2540 D34 2006",
         "Ubicacion": "(33.5, 2) Estantería 3 Repisa N",
-        "id": 609
+        "id": 607
     },
     {
         "Titulo": "Arquitectura y Clima.",
@@ -6707,7 +6685,7 @@
         "Editorial": "GG",
         "LCC": "NA 2540 O44 2002",
         "Ubicacion": "(33.7, 2) Estantería 3 Repisa N",
-        "id": 610
+        "id": 608
     },
     {
         "Titulo": "Why Architecture Matters.",
@@ -6718,7 +6696,7 @@
         "Editorial": "Yale.",
         "LCC": "NA 2540 G63 2009",
         "Ubicacion": "(34, 2) Estantería 3 Repisa N",
-        "id": 611
+        "id": 609
     },
     {
         "Titulo": "Architectural Handbook.",
@@ -6729,7 +6707,7 @@
         "Editorial": "John Wiley & Sons.",
         "LCC": "NA 2540 K37",
         "Ubicacion": "(34.5, 2) Estantería 3 Repisa N",
-        "id": 612
+        "id": 610
     },
     {
         "Titulo": "Sistemas arquitectónicos y urbanos.",
@@ -6740,7 +6718,7 @@
         "Editorial": "trillas.",
         "LCC": "NA 2540 S3",
         "Ubicacion": "(35, 2) Estantería 3 Repisa N",
-        "id": 613
+        "id": 611
     },
     {
         "Titulo": "Arquitectura y Clima.",
@@ -6751,7 +6729,7 @@
         "Editorial": "GG",
         "LCC": "NA 2541 O44 2015",
         "Ubicacion": "(35.5, 2) Estantería 3 Repisa N",
-        "id": 614
+        "id": 612
     },
     {
         "Titulo": "Evolution Blue.",
@@ -6762,7 +6740,7 @@
         "Editorial": "ThyssenKrupp.",
         "LCC": "NA 2542 R63 2020",
         "Ubicacion": "(36, 2) Estantería 3 Repisa N",
-        "id": 615
+        "id": 613
     },
     {
         "Titulo": "Natural Solar Architecture a pasive primer.",
@@ -6773,7 +6751,7 @@
         "Editorial": "Van Nostrand Reinhold Company",
         "LCC": "NA 2542 S6 W74",
         "Ubicacion": "(36.3, 2) Estantería 3 Repisa N",
-        "id": 616
+        "id": 614
     },
     {
         "Titulo": "Becoming a Green Building Professional.",
@@ -6784,7 +6762,7 @@
         "Editorial": "John Wiley & Sons, Inc.",
         "LCC": "NA 2542 36 H46 2012",
         "Ubicacion": "(36.5, 2) Estantería 3 Repisa N",
-        "id": 617
+        "id": 615
     },
     {
         "Titulo": "The Guidebook to Sustainable Design.",
@@ -6795,7 +6773,7 @@
         "Editorial": "John Wiley & Sons, Inc.",
         "LCC": "NA 2542 36 M46 2006",
         "Ubicacion": "(37, 2) Estantería 3 Repisa N",
-        "id": 618
+        "id": 616
     },
     {
         "Titulo": "Ecological Architecture.",
@@ -6806,7 +6784,7 @@
         "Editorial": "Thames & Hudson.",
         "LCC": "NA 2542 36 S74 2006",
         "Ubicacion": "(37.5, 2) Estantería 3 Repisa N",
-        "id": 619
+        "id": 617
     },
     {
         "Titulo": "Arquitectura Ecologica Tropical.",
@@ -6817,7 +6795,7 @@
         "Editorial": "editorial concepto, s.a.",
         "LCC": "NA 2542 T7 D4",
         "Ubicacion": "(37.7, 2) Estantería 3 Repisa N",
-        "id": 620
+        "id": 618
     },
     {
         "Titulo": "Tropical Architecture.",
@@ -6828,7 +6806,7 @@
         "Editorial": "Prestel.",
         "LCC": "NA 2542 T7 L38 2005",
         "Ubicacion": "(38, 2) Estantería 3 Repisa N",
-        "id": 621
+        "id": 619
     },
     {
         "Titulo": "Human Dimension & Interior Space.",
@@ -6839,7 +6817,7 @@
         "Editorial": "Whitney Library of Design.",
         "LCC": "NA 2542.4 P356",
         "Ubicacion": "(38.5, 2) Estantería 3 Repisa N",
-        "id": 622
+        "id": 620
     },
     {
         "Titulo": "Water Spaces of the World V.3.",
@@ -6850,7 +6828,7 @@
         "Editorial": "The Images Publishing Group Pty Ltd.",
         "LCC": "NA 2542.8 G73 2001",
         "Ubicacion": "(39, 2) Estantería 3 Repisa N",
-        "id": 623
+        "id": 621
     },
     {
         "Titulo": "Water and Architecture.",
@@ -6861,7 +6839,7 @@
         "Editorial": "Harry N. Abrams, Inc., Publishers.",
         "LCC": "NA 2542.8 M66",
         "Ubicacion": "(39.5, 2) Estantería 3 Repisa N",
-        "id": 624
+        "id": 622
     },
     {
         "Titulo": "Water Spaces of the World V.2.",
@@ -6872,7 +6850,7 @@
         "Editorial": "The Images Publishing Group Pty Ltd.",
         "LCC": "NA 2542.8 W38 1999",
         "Ubicacion": "(40, 2) Estantería 3 Repisa N",
-        "id": 625
+        "id": 623
     },
     {
         "Titulo": "Architecture and Water.",
@@ -6883,7 +6861,7 @@
         "Editorial": "Van Nostrand Reinhold Company: New York.",
         "LCC": "NA 2542.8 W95 2000",
         "Ubicacion": "(40.5, 2) Estantería 3 Repisa N",
-        "id": 626
+        "id": 624
     },
     {
         "Titulo": "Entre el Paisaje y la Arquitectura.",
@@ -6894,7 +6872,7 @@
         "Editorial": "NEREA.",
         "LCC": "NA 2542.35 G73 2009",
         "Ubicacion": "(40.8, 2) Estantería 3 Repisa N",
-        "id": 627
+        "id": 625
     },
     {
         "Titulo": "Gentle Architecture.",
@@ -6905,7 +6883,7 @@
         "Editorial": "McGraw-Hill.",
         "LCC": "NA 2542.35 W44",
         "Ubicacion": "(41, 2) Estantería 3 Repisa N",
-        "id": 628
+        "id": 626
     },
     {
         "Titulo": "Towards zero-energy architecture: new solar design",
@@ -6916,7 +6894,7 @@
         "Editorial": "Laurence king.",
         "LCC": "NA 2542.36 G89 2010",
         "Ubicacion": "Oficina D-3",
-        "id": 629
+        "id": 627
     },
     {
         "Titulo": "The Architecture of Wellbeing.",
@@ -6927,7 +6905,7 @@
         "Editorial": "LINKS.",
         "LCC": "NA 2542.36 K73 2014",
         "Ubicacion": "(41.5, 2) Estantería 3 Repisa N",
-        "id": 630
+        "id": 628
     },
     {
         "Titulo": "ECO REMODELING GREEN ARCHITECTURE.",
@@ -6938,7 +6916,7 @@
         "Editorial": "monsa.",
         "LCC": "NA 2542.36 M56 2012",
         "Ubicacion": "(42.5, 2) Estantería 3 Repisa N",
-        "id": 631
+        "id": 629
     },
     {
         "Titulo": "The Image of the City.",
@@ -6949,7 +6927,7 @@
         "Editorial": "The MIT Press.",
         "LCC": "NA 9108 L9",
         "Ubicacion": "(43.5, 2)",
-        "id": 632
+        "id": 630
     },
     {
         "Titulo": "Integrated Design in Contemporary Architecture.",
@@ -6960,7 +6938,7 @@
         "Editorial": "Princentonn Architectural Press.",
         "LCC": "NA 2542.36 M64 2008",
         "Ubicacion": "(28.5, 1) Estantería 3 Repisa N",
-        "id": 633
+        "id": 631
     },
     {
         "Titulo": "Sustainable Place.",
@@ -6971,7 +6949,7 @@
         "Editorial": "Wiley-Academy.",
         "LCC": "NA 2542.36 P45 2003",
         "Ubicacion": "(29, 1) Estantería 3 Repisa N",
-        "id": 634
+        "id": 632
     },
     {
         "Titulo": "Clubs and Resorts.",
@@ -6982,7 +6960,7 @@
         "Editorial": "Editors  of PBC International, Inc.",
         "LCC": "NA 2543 R43 C58",
         "Ubicacion": "(29.3, 1) Estantería 3 Repisa N",
-        "id": 635
+        "id": 633
     },
     {
         "Titulo": "El Papel de los Arquitectos en el Desarrollo Nacional.",
@@ -6993,7 +6971,7 @@
         "Editorial": "ASIC",
         "LCC": "NA 2543 S6 L36",
         "Ubicacion": "(29.5, 1) Estantería 3 Repisa N",
-        "id": 636
+        "id": 634
     },
     {
         "Titulo": "Las siete lámparas de la arquitectura.",
@@ -7004,7 +6982,7 @@
         "Editorial": "STYLOS",
         "LCC": "NA 2550 R84",
         "Ubicacion": "(29.7, 1) Estantería 3 Repisa N",
-        "id": 637
+        "id": 635
     },
     {
         "Titulo": "Las siete lámparas de la arquitectura.",
@@ -7015,7 +6993,7 @@
         "Editorial": "Ediciones Coyoacán.",
         "LCC": "NA 2550 R84 2001",
         "Ubicacion": "(30, 1) Estantería 3 Repisa N",
-        "id": 638
+        "id": 636
     },
     {
         "Titulo": "Looking Around.",
@@ -7026,7 +7004,7 @@
         "Editorial": "Penguin Books",
         "LCC": "NA 2550 R97",
         "Ubicacion": "(30.2, 1) Estantería 3 Repisa N",
-        "id": 639
+        "id": 637
     },
     {
         "Titulo": "Experiencing Architecture.",
@@ -7037,7 +7015,7 @@
         "Editorial": "The MIT Press.",
         "LCC": "NA 2550 R313",
         "Ubicacion": "(30.5, 1) Estantería 3 Repisa N",
-        "id": 640
+        "id": 638
     },
     {
         "Titulo": "The Portafolio and the Diagram.",
@@ -7048,7 +7026,7 @@
         "Editorial": "The MIT Press.",
         "LCC": "NA 2584 P35 2002",
         "Ubicacion": "(30.7, 1) Estantería 3 Repisa N",
-        "id": 641
+        "id": 639
     },
     {
         "Titulo": "Architectural Formulas.",
@@ -7059,7 +7037,7 @@
         "Editorial": "McGraw-Hill.",
         "LCC": "NA 2590 A7",
         "Ubicacion": "(31, 1) Estantería 3 Repisa N",
-        "id": 642
+        "id": 640
     },
     {
         "Titulo": "El dibujo en arquitectura: Técnicas, tipos, lugares.",
@@ -7070,7 +7048,7 @@
         "Editorial": "Blume.",
         "LCC": "NA 2695 D47 2010",
         "Ubicacion": "Oficina D-3",
-        "id": 643
+        "id": 641
     },
     {
         "Titulo": "Mnaual de dibujo arquitectónico.",
@@ -7081,7 +7059,7 @@
         "Editorial": "GG",
         "LCC": "NA 2700 C47",
         "Ubicacion": "(31.4, 1) Estantería 3 Repisa N",
-        "id": 644
+        "id": 642
     },
     {
         "Titulo": "Working Drawing Handbook.",
@@ -7092,7 +7070,7 @@
         "Editorial": "Van Nostrand Reinhold Company.",
         "LCC": "NA 2700 M4",
         "Ubicacion": "(31.6, 1) Estantería 3 Repisa N",
-        "id": 645
+        "id": 643
     },
     {
         "Titulo": "Drawing  for architects.",
@@ -7103,7 +7081,7 @@
         "Editorial": "Rockport publishers.",
         "LCC": "NA 2700 M43 2014",
         "Ubicacion": "Oficina D-3",
-        "id": 646
+        "id": 644
     },
     {
         "Titulo": "Sketch Public Buildings.",
@@ -7114,7 +7092,7 @@
         "Editorial": "Loft Publications.",
         "LCC": "NA 2700 P37 2009",
         "Ubicacion": "(32, 1) Estantería 3 Repisa N",
-        "id": 647
+        "id": 645
     },
     {
         "Titulo": "Graphic Problem Solving for Architects and Designers",
@@ -7125,7 +7103,7 @@
         "Editorial": "Van Nostrand Reinhold Company.",
         "LCC": "NA 2705 L37",
         "Ubicacion": "(32.3, 1) Estantería 3 Repisa N",
-        "id": 648
+        "id": 646
     },
     {
         "Titulo": "Graphic Thinking for Architects and Designers.",
@@ -7136,7 +7114,7 @@
         "Editorial": "Van Nostrand Reinhold Company",
         "LCC": "NA 2705 L38",
         "Ubicacion": "(32.5, 1) Estantería 3 Repisa N",
-        "id": 649
+        "id": 647
     },
     {
         "Titulo": "Drawing Design.",
@@ -7147,7 +7125,7 @@
         "Editorial": "Pepper Publishing.",
         "LCC": "NA 2705 L62",
         "Ubicacion": "(32. 8, 1) Estantería 3 Repisa N",
-        "id": 650
+        "id": 648
     },
     {
         "Titulo": "Color in Architectural Illustration.",
@@ -7158,7 +7136,7 @@
         "Editorial": "Van Nostrand Reinhold Company.",
         "LCC": "NA 2706 G7 R63",
         "Ubicacion": "(33, 1) Estantería 3 Repisa N",
-        "id": 651
+        "id": 649
     },
     {
         "Titulo": "Creating and American Masterpiece.",
@@ -7169,7 +7147,7 @@
         "Editorial": "THE AIA PRESS.",
         "LCC": "NA 2707 M85 A4",
         "Ubicacion": "(33.4, 1) Estantería 3 Repisa N",
-        "id": 652
+        "id": 650
     },
     {
         "Titulo": "Dibujo y Proyecto.",
@@ -7180,7 +7158,7 @@
         "Editorial": "GG",
         "LCC": "NA 2708 C4918 2002",
         "Ubicacion": "(33.8, 1) Estantería 3 Repisa N",
-        "id": 653
+        "id": 651
     },
     {
         "Titulo": "Técnica 5 de Represenctación.",
@@ -7191,7 +7169,7 @@
         "Editorial": "promopress.",
         "LCC": "NA 2708 F37 2008",
         "Ubicacion": "(34, 1) Estantería 3 Repisa N",
-        "id": 654
+        "id": 652
     },
     {
         "Titulo": "Graphics fot Architecture.",
@@ -7202,7 +7180,7 @@
         "Editorial": "Van Nostrand Reinhold Company",
         "LCC": "NA 2708 F67",
         "Ubicacion": "(34.3, 1) Estantería 3 Repisa N",
-        "id": 655
+        "id": 653
     },
     {
         "Titulo": "Architect´s Sketchbook.",
@@ -7213,7 +7191,7 @@
         "Editorial": "Metropolis Books.",
         "LCC": "NA 2708 J66 2011",
         "Ubicacion": "(34.8, 1)",
-        "id": 656
+        "id": 654
     },
     {
         "Titulo": "Freehand Sketching.",
@@ -7224,7 +7202,7 @@
         "Editorial": "NORTON & COMPANY",
         "LCC": "NA 2708 L37 2004",
         "Ubicacion": "(35, 1) Estantería 3 Repisa N",
-        "id": 657
+        "id": 655
     },
     {
         "Titulo": "Architect´s Studio Handbook.",
@@ -7235,7 +7213,18 @@
         "Editorial": "McGraw-Hill.",
         "LCC": "NA 2708 P38",
         "Ubicacion": "(35.5, 1) Estantería 3 Repisa N",
-        "id": 658
+        "id": 656
+    },
+    {
+        "Titulo": "Interior Graphic and Design Standars.",
+        "Autor": "Reznikoff.",
+        "ISBN": "0-8230-7298-3",
+        "Materia": "Perspective.",
+        "Año": "1986",
+        "Editorial": "Whitney.",
+        "LCC": "NA 2708 R49",
+        "Ubicacion": "(36.5, 1) Estanteria 3 Repisa N",
+        "id": 657
     },
     {
         "Titulo": "Construction and Design Manual: Drawing for architects.",
@@ -7246,7 +7235,7 @@
         "Editorial": "Pendiente",
         "LCC": "NA 2708 M48 2015",
         "Ubicacion": "1: (Oficina D-3) Estantería 3 Repisa N, 2: (37, 1)",
-        "id": 659
+        "id": 658
     },
     {
         "Titulo": "Architecture in Perspective: Construction, representation, design, and color.",
@@ -7257,7 +7246,7 @@
         "Editorial": "Whitney Library Company",
         "LCC": "NA 2710 M6413",
         "Ubicacion": "(37.4, 1) Estantería 3 Repisa N",
-        "id": 660
+        "id": 659
     },
     {
         "Titulo": "The Professional Practice od Architectural Working Drawing.",
@@ -7268,7 +7257,7 @@
         "Editorial": "Wiley",
         "LCC": "NA 2713 W34 2017",
         "Ubicacion": "1: (Oficina D-3) 2: (37.6, 1) Estantería 3 Repisa N",
-        "id": 661
+        "id": 660
     },
     {
         "Titulo": "The Professional Handbook of Architectural Working Drawings.",
@@ -7279,7 +7268,7 @@
         "Editorial": "John Wiley & Sons, Inc.",
         "LCC": "NA 2713 W338",
         "Ubicacion": "(38, 1) Estantería 3 Repisa N",
-        "id": 662
+        "id": 661
     },
     {
         "Titulo": "Architectural Detailing in Residential Interiors.",
@@ -7290,7 +7279,7 @@
         "Editorial": "Whitney Library of Design.",
         "LCC": "NA 2718 S7",
         "Ubicacion": "(38.5, 1) Estantería 3 Repisa N",
-        "id": 663
+        "id": 662
     },
     {
         "Titulo": "The Professional Practice of Architectural Detailing.",
@@ -7301,7 +7290,7 @@
         "Editorial": "John Wiley & Sons.",
         "LCC": "NA 2718 W34",
         "Ubicacion": "(39, 1)   Estantería 3 Repisa N",
-        "id": 664
+        "id": 663
     },
     {
         "Titulo": "Revit Architecture.",
@@ -7312,7 +7301,7 @@
         "Editorial": "Alfaomega.",
         "LCC": "NA 2728 A48 2016",
         "Ubicacion": "(39.5, 1) Estantería 3 Repisa N",
-        "id": 665
+        "id": 664
     },
     {
         "Titulo": "Architecture Beyond BIM.",
@@ -7323,7 +7312,7 @@
         "Editorial": "Pendiente",
         "LCC": "NA 2728 B43 2025",
         "Ubicacion": "1: (Oficina D-3) Estantería 3 Repisa N, 2: (39.7, 1)",
-        "id": 666
+        "id": 665
     },
     {
         "Titulo": "Perspective Grid Sourcebook.",
@@ -7334,7 +7323,7 @@
         "Editorial": "Via Nostrand Reinhold.",
         "LCC": "NA 2728 B87",
         "Ubicacion": "(40, 1) Estantería 3 Repisa N",
-        "id": 667
+        "id": 666
     },
     {
         "Titulo": "Comunication and Design with the Internet.",
@@ -7345,7 +7334,7 @@
         "Editorial": "W. W. Norton & Company.",
         "LCC": "NA 2728 C62",
         "Ubicacion": "(40.5, 1) Estantería 3 Repisa N",
-        "id": 668
+        "id": 667
     },
     {
         "Titulo": "Introducing Revit Architecture 2009 BIM for beginners.",
@@ -7356,7 +7345,7 @@
         "Editorial": "John Wiley Publishing, Inc.",
         "LCC": "NA 2728 D45 2008",
         "Ubicacion": "(40.8, 1) Estantería 3 Repisa N",
-        "id": 669
+        "id": 668
     },
     {
         "Titulo": "Programación y programa arquitectónicos.",
@@ -7367,7 +7356,7 @@
         "Editorial": "Tilde.",
         "LCC": "NA 2728 F665",
         "Ubicacion": "(41, 1) Estantería 3 Repisa N",
-        "id": 670
+        "id": 669
     },
     {
         "Titulo": "Problem Seeking: An Architectural Programming Primer.",
@@ -7378,7 +7367,7 @@
         "Editorial": "John Wiley & Sons, Inc.",
         "LCC": "NA 2728 P46 2012",
         "Ubicacion": "Oficina D-3",
-        "id": 671
+        "id": 670
     },
     {
         "Titulo": "Increasing Autodesk Revit Productivity for BIM Projects.",
@@ -7389,7 +7378,7 @@
         "Editorial": "Packt",
         "LCC": "NA 2728 R63 2021",
         "Ubicacion": "(41.5, 1) Estantería 3 Repisa N",
-        "id": 672
+        "id": 671
     },
     {
         "Titulo": "Design Integration Using Autodesk Revit 2023.",
@@ -7400,7 +7389,7 @@
         "Editorial": "Pendiente",
         "LCC": "NA 2728 S75 2015",
         "Ubicacion": "1:(Oficina D-3) Estantería 3 Repisa N, 2: (41.7, 1)",
-        "id": 673
+        "id": 672
     },
     {
         "Titulo": "Rendering in SketchUp: From Modeling to Presentation for Architecture, Landscape Architecture, and Interior Design.",
@@ -7411,7 +7400,7 @@
         "Editorial": "John Wiley & Sons, Inc.",
         "LCC": "NA 2728 T36 2013",
         "Ubicacion": "Oficina D-3",
-        "id": 674
+        "id": 673
     },
     {
         "Titulo": "Revit 2024 for Architecture: No experience required.",
@@ -7422,7 +7411,7 @@
         "Editorial": "SYBEX.",
         "LCC": "NA 2728 W56 2024",
         "Ubicacion": "(42, 1) Estantería 3 Repisa N",
-        "id": 675
+        "id": 674
     },
     {
         "Titulo": "A Pattern Language.",
@@ -7433,7 +7422,7 @@
         "Editorial": "Oxford university press",
         "LCC": "NA 2750 A44 1977",
         "Ubicacion": "Oficina D-3",
-        "id": 676
+        "id": 675
     },
     {
         "Titulo": "El anteproyecto arquitectónico.",
@@ -7444,7 +7433,7 @@
         "Editorial": "LIMUSA WILEY.",
         "LCC": "NA 2750 A55 2004",
         "Ubicacion": "(42.5, 1) Estantería 3 Repisa N",
-        "id": 677
+        "id": 676
     },
     {
         "Titulo": "The Architect´s Studio Companion",
@@ -7455,7 +7444,7 @@
         "Editorial": "Wiley.",
         "LCC": "NA 2750 .A556 2022",
         "Ubicacion": "Oficina D-3",
-        "id": 678
+        "id": 677
     },
     {
         "Titulo": "Análisis de la forma: Urbanismo y Arquitectura.",
@@ -7466,7 +7455,7 @@
         "Editorial": "GG",
         "LCC": "NA 2750 B34 1998",
         "Ubicacion": "(28.5, 0) Estantería 3 Repisa N",
-        "id": 679
+        "id": 678
     },
     {
         "Titulo": "Manual de criterios de diseño urbano.",
@@ -7477,7 +7466,7 @@
         "Editorial": "trillas.",
         "LCC": "NA 2750 B38",
         "Ubicacion": "(28.7, 0) Estantería 3 Repisa N",
-        "id": 680
+        "id": 679
     },
     {
         "Titulo": "Design Intervention.",
@@ -7488,7 +7477,7 @@
         "Editorial": "Van Nostrand Reinhold.",
         "LCC": "NA 2750 D399",
         "Ubicacion": "(29, 0 Estantería 3 Repisa N)",
-        "id": 681
+        "id": 680
     },
     {
         "Titulo": "The Architect´s Portable Handbook.",
@@ -7499,7 +7488,7 @@
         "Editorial": "McGraw-Hill.",
         "LCC": "NA 2750NG7 2003",
         "Ubicacion": "(29.5, 0) Estantería 3 Repisa N",
-        "id": 682
+        "id": 681
     },
     {
         "Titulo": "Visual Research Methods in Design.",
@@ -7510,7 +7499,7 @@
         "Editorial": "Van Nostrand Reinhold.",
         "LCC": "NA 2750 S25",
         "Ubicacion": "(30, 0) Estantería 3 Repisa N",
-        "id": 683
+        "id": 682
     },
     {
         "Titulo": "Design Cost Analysis.",
@@ -7521,7 +7510,7 @@
         "Editorial": "McGraw-Hill.",
         "LCC": "NA 2750 S94",
         "Ubicacion": "(30.5, 0) Estantería 3 Repisa N",
-        "id": 684
+        "id": 683
     },
     {
         "Titulo": "Manual de Conceptos de Formas Arquitectónicas.",
@@ -7532,7 +7521,7 @@
         "Editorial": "trillas",
         "LCC": "NA 2750 W55",
         "Ubicacion": "(31, 0) Estantería 3 Repisa N",
-        "id": 685
+        "id": 684
     },
     {
         "Titulo": "Landscape Architecture Defining the Craft.",
@@ -7543,7 +7532,7 @@
         "Editorial": "ORO",
         "LCC": "NA 2751 W35 2005",
         "Ubicacion": "(31.2, 0) Estantería 3 Repisa N",
-        "id": 686
+        "id": 685
     },
     {
         "Titulo": "Minimalismos.",
@@ -7554,7 +7543,7 @@
         "Editorial": "GG",
         "LCC": "NA 2755 Z3",
         "Ubicacion": "(31.5, 0) Estantería 3 Repisa N",
-        "id": 687
+        "id": 686
     },
     {
         "Titulo": "La geometría en la arquitectura.",
@@ -7565,7 +7554,7 @@
         "Editorial": "trillas.",
         "LCC": "NA 2760 B5.3",
         "Ubicacion": "(31.7, 0) Estantería 3 Repisa N",
-        "id": 688
+        "id": 687
     },
     {
         "Titulo": "Architecture: Form, space and order.",
@@ -7576,7 +7565,7 @@
         "Editorial": "John Wiley & Sons, Inc.",
         "LCC": "NA 2760 C46 1996",
         "Ubicacion": "(32, 0) Estantería 3 Repisa N",
-        "id": 689
+        "id": 688
     },
     {
         "Titulo": "EL Modulor.",
@@ -7587,7 +7576,7 @@
         "Editorial": "Poseidon.",
         "LCC": "NA 2760 J41961",
         "Ubicacion": "(32.5, 0) Estantería 3 Repisa N",
-        "id": 690
+        "id": 689
     },
     {
         "Titulo": "Space planning basics.",
@@ -7598,7 +7587,7 @@
         "Editorial": "John Wiley & Sons, Inc.",
         "LCC": "NA 2765 K37 2004",
         "Ubicacion": "(32.7, 0) Estantería 3 Repisa N",
-        "id": 691
+        "id": 690
     },
     {
         "Titulo": "Drawing Interior Architecture.",
@@ -7609,7 +7598,7 @@
         "Editorial": "Whitney Library of Design.",
         "LCC": "NA 2780 D53",
         "Ubicacion": "(33, 0) Estantería 3 Repisa N",
-        "id": 692
+        "id": 691
     },
     {
         "Titulo": "Rendering in pen and ink.",
@@ -7620,7 +7609,7 @@
         "Editorial": "Watson-Guptill Publications, New York.",
         "LCC": "NA 2780 G86 1976",
         "Ubicacion": "(33.3, 0) Estantería 3 Repisa N",
-        "id": 693
+        "id": 692
     },
     {
         "Titulo": "Detail in Contemporary Lighting Design.",
@@ -7631,7 +7620,7 @@
         "Editorial": "Laurence King Publishing.",
         "LCC": "NA 2749 E58 2012",
         "Ubicacion": "(33.5, 0) Estantería 3 Repisa N",
-        "id": 694
+        "id": 693
     },
     {
         "Titulo": "Últimas Tendencias en Iluminación.",
@@ -7642,7 +7631,7 @@
         "Editorial": "NUMEN.",
         "LCC": "NA 2794 M37 2014",
         "Ubicacion": "(33.8, 0) Estantería 3 Repisa N",
-        "id": 695
+        "id": 694
     },
     {
         "Titulo": "Maquetas de arquitectura: Técnicas y construcción.",
@@ -7653,7 +7642,7 @@
         "Editorial": "GG",
         "LCC": "NA 2795 K66 2009",
         "Ubicacion": "(34, 0) Estantería 3 Repisa N",
-        "id": 696
+        "id": 695
     },
     {
         "Titulo": "Colors of the World.",
@@ -7664,7 +7653,7 @@
         "Editorial": "W. W. Norton & Company.",
         "LCC": "NA 2795 L42513 2004",
         "Ubicacion": "(34.4, 0) Estantería 3 Repisa N",
-        "id": 697
+        "id": 696
     },
     {
         "Titulo": "Today´s Architectural Mirror.",
@@ -7675,7 +7664,7 @@
         "Editorial": "Van Nostrand Reinhold Company.",
         "LCC": "NA 2796 H49",
         "Ubicacion": "(34.6, 0) Estantería 3 Repisa N",
-        "id": 698
+        "id": 697
     },
     {
         "Titulo": "Ceilings, suspension systems & acoustical walls.",
@@ -7686,7 +7675,7 @@
         "Editorial": "Armstrong.",
         "LCC": "NA 2835 A76 2005",
         "Ubicacion": "(35, 0) Estantería 3 Repisa N",
-        "id": 699
+        "id": 698
     },
     {
         "Titulo": "Details in Architecture.",
@@ -7697,7 +7686,7 @@
         "Editorial": "Pendiente",
         "LCC": "NA 2840 B67 2004",
         "Ubicacion": "1: (Libro en biblioteca CDMX - Proyecto Mazarit) 2: (35.1, 0)  Estantería 3 Repisa N",
-        "id": 700
+        "id": 699
     },
     {
         "Titulo": "Architectural Details.",
@@ -7708,7 +7697,7 @@
         "Editorial": "Schiffer Publishing, Ltd.",
         "LCC": "NA 2840 C66 2005",
         "Ubicacion": "(35.3, 0) Estantería 3 Repisa N",
-        "id": 701
+        "id": 700
     },
     {
         "Titulo": "Details in Contemporary Architecture.",
@@ -7719,7 +7708,7 @@
         "Editorial": "Princeton Architectural Press.",
         "LCC": "NA 2840 D454 2006",
         "Ubicacion": "1: (Libro en biblioteca CDMX - Proyecto Mazarit) 2: (35.4, 0) Estantería 3 Repisa N",
-        "id": 702
+        "id": 701
     },
     {
         "Titulo": "The Details of Modern Architecture.",
@@ -7730,7 +7719,7 @@
         "Editorial": "The MIT Press.",
         "LCC": "NA 2840 F67",
         "Ubicacion": "(35.5, 0) Estantería 3 Repisa N",
-        "id": 703
+        "id": 702
     },
     {
         "Titulo": "Tadao Ando Details.",
@@ -7741,7 +7730,7 @@
         "Editorial": "Pendiente",
         "LCC": "NA 2840 F86",
         "Ubicacion": "1: (Libro en biblioteca CDMX - Proyecto Mazarit) 2: (36, 0) Estantería 3 Repisa N",
-        "id": 704
+        "id": 703
     },
     {
         "Titulo": "The Anatomy of a House.",
@@ -7752,7 +7741,7 @@
         "Editorial": "Doubleday.",
         "LCC": "NA 2840 G74",
         "Ubicacion": "(36, 0) Estantería 3 Repisa N",
-        "id": 705
+        "id": 704
     },
     {
         "Titulo": "Financial Times Print Works.",
@@ -7763,7 +7752,7 @@
         "Editorial": "Van Nostrand Reinhold.",
         "LCC": "NA 2840 G76",
         "Ubicacion": "(36. 2, 0) Estantería 3 Repisa N",
-        "id": 706
+        "id": 705
     },
     {
         "Titulo": "Pictorial Encyclopedia of Historic Architectural Plans, Details and Elements.",
@@ -7774,7 +7763,7 @@
         "Editorial": "Dover Publications, Inc., New York",
         "LCC": "NA 2840 H34 1984",
         "Ubicacion": "(36.3, 0) Estantería 3 Repisa N",
-        "id": 707
+        "id": 706
     },
     {
         "Titulo": "Architectural Detailing in Contract Interiors.",
@@ -7785,7 +7774,7 @@
         "Editorial": "Whitney Library Company.",
         "LCC": "NA 2840 S73",
         "Ubicacion": "(36.5, 0) Estantería 3 Repisa N",
-        "id": 708
+        "id": 707
     },
     {
         "Titulo": "Interior Design Illustrated.",
@@ -7796,7 +7785,7 @@
         "Editorial": "Van Nostrand Reinhold.",
         "LCC": "NA 2850 C45",
         "Ubicacion": "(37, 0) Estantería 3 Repisa N",
-        "id": 709
+        "id": 708
     },
     {
         "Titulo": "The Elements of Style.",
@@ -7807,7 +7796,7 @@
         "Editorial": "Simon and Schuster.",
         "LCC": "NA 2850 E44",
         "Ubicacion": "(37.5, 0) Estantería 3 Repisa N",
-        "id": 710
+        "id": 709
     },
     {
         "Titulo": "Casa Moderna.",
@@ -7818,7 +7807,7 @@
         "Editorial": "Blume.",
         "LCC": "NA 2855 W43 2005",
         "Ubicacion": "(38, 0) Estantería 3 Repisa N",
-        "id": 711
+        "id": 710
     },
     {
         "Titulo": "Coutyards: Intimate Outdoor Spaces.",
@@ -7829,7 +7818,7 @@
         "Editorial": "Gibbs Smith, Publisher.",
         "LCC": "NA 2858 K45 2005",
         "Ubicacion": "(38.2, 0) Estantería 3 Repisa N",
-        "id": 712
+        "id": 711
     },
     {
         "Titulo": "Colums.",
@@ -7840,7 +7829,7 @@
         "Editorial": "Academy Editions.",
         "LCC": "NA 2860 A33 1998",
         "Ubicacion": "(38.4, 0) Estantería 3 Repisa N",
-        "id": 713
+        "id": 712
     },
     {
         "Titulo": "Exterior Building Enclosures.",
@@ -7851,7 +7840,7 @@
         "Editorial": "John Wiley & Sons",
         "LCC": "NA 2940 B77 2013",
         "Ubicacion": "1: (Libro en biblioteca CDMX - Proyecto Mazarit) 2: (38.5, 0) Estantería 3 Repisa N",
-        "id": 714
+        "id": 713
     },
     {
         "Titulo": "Contemporary Curtain Wall Architecture.",
@@ -7862,7 +7851,7 @@
         "Editorial": "Pendiente",
         "LCC": "NA 2940 M88 2009",
         "Ubicacion": "1:(Libro en biblioteca CDMX- Proyecto Mazarit.) 2:(38.9, 0) Estantería 3 Repisa N",
-        "id": 715
+        "id": 714
     },
     {
         "Titulo": "Doors.",
@@ -7873,7 +7862,7 @@
         "Editorial": "Firefly Books.",
         "LCC": "NA 3010 W553 2009",
         "Ubicacion": "(39, 0) Estantería 3 Repisa N",
-        "id": 716
+        "id": 715
     },
     {
         "Titulo": "Detail in Contemporary Staircase Design.",
@@ -7884,7 +7873,7 @@
         "Editorial": "Laurence King Publishing.",
         "LCC": "NA 3050 B37 2013",
         "Ubicacion": "1: (Oficina D-3) 2: (39.2, 0) Estantería 3 Repisa N",
-        "id": 717
+        "id": 716
     },
     {
         "Titulo": "Detail Contemporary Staircase Design.",
@@ -7895,7 +7884,7 @@
         "Editorial": "Laurence King Publishing",
         "LCC": "NA 3050 B37 2013",
         "Ubicacion": "1: (Libro en biblioteca CDMX - Proyecto Mazarit) 2: (39.2, 0) Estantería 3 Repisa N",
-        "id": 718
+        "id": 717
     },
     {
         "Titulo": "Stairs | Scale.",
@@ -7906,7 +7895,7 @@
         "Editorial": "Scale.",
         "LCC": "NA 3060 S18 2002",
         "Ubicacion": "1: (Libro en biblioteca CDMX - Proyecto) 2:(39.2, 0) Estantería 3 Repisa N",
-        "id": 719
+        "id": 718
     },
     {
         "Titulo": "Architectural Details Balconies.",
@@ -7917,7 +7906,7 @@
         "Editorial": "Braun.",
         "LCC": "NA 3900 B73 2008",
         "Ubicacion": "1: (Libro en biblioteca CDMX - Proyecto Mazarit) 2: (39.2, 0) Estantería 3 Repisa N",
-        "id": 720
+        "id": 719
     },
     {
         "Titulo": "Classic French Wrought Iron.",
@@ -7928,7 +7917,7 @@
         "Editorial": "W. W. Norton & Company.",
         "LCC": "NA 3950 L413 2004",
         "Ubicacion": "(39.5, 0) Estantería 3 Repisa N",
-        "id": 721
+        "id": 720
     },
     {
         "Titulo": "Words and Building.",
@@ -7939,7 +7928,7 @@
         "Editorial": "Whitney Library of Design.",
         "LCC": "NA 4050.15 K56",
         "Ubicacion": "(39.7, 0) Estantería 3 Repisa N",
-        "id": 722
+        "id": 721
     },
     {
         "Titulo": "Brick a world history.",
@@ -7950,7 +7939,7 @@
         "Editorial": "Thames & Judson.",
         "LCC": "NA 4120 C36 2003",
         "Ubicacion": "(40, 0) Estantería 3 Repisa N",
-        "id": 723
+        "id": 722
     },
     {
         "Titulo": "Living Natural Stone.",
@@ -7961,7 +7950,7 @@
         "Editorial": "Levatina HQ.",
         "LCC": "NA 4125 L48 2020",
         "Ubicacion": "(40.2, 0) Estantería 3 Repisa N",
-        "id": 724
+        "id": 723
     },
     {
         "Titulo": "A History of Building Types.",
@@ -7972,7 +7961,7 @@
         "Editorial": "Bollingen Series XXXV",
         "LCC": "NA 4170 P48",
         "Ubicacion": "(40.5, 0) Estantería 3 Repisa N",
-        "id": 725
+        "id": 724
     },
     {
         "Titulo": "Cathedral.",
@@ -7983,7 +7972,7 @@
         "Editorial": "Houghton Mifflin Company.",
         "LCC": "NA 4830 M32",
         "Ubicacion": "(40.8, 0) Estantería 3 Repisa N",
-        "id": 726
+        "id": 725
     },
     {
         "Titulo": "Arquitectura y Carpinteria Mudejar en Nueva España.",
@@ -7994,7 +7983,7 @@
         "Editorial": "Grupo Azabache.",
         "LCC": "NA 5253 A77 1992",
         "Ubicacion": "(41, 0) Estantería 3 Repisa N",
-        "id": 727
+        "id": 726
     },
     {
         "Titulo": "Handbook of Architectural Details for Commercial Buildings.",
@@ -8005,7 +7994,7 @@
         "Editorial": "McGraw-Hill.",
         "LCC": "NA 6212 H36",
         "Ubicacion": "(41.5, 0) Estantería 3 Repisa N",
-        "id": 728
+        "id": 727
     },
     {
         "Titulo": "Espacios en Arquitectura III.",
@@ -8016,7 +8005,7 @@
         "Editorial": "Arquitectos Editores Mexicanos.",
         "LCC": "NA 6214 M6 E785 2001",
         "Ubicacion": "(41.9, 0) Estantería 3 Repisa N",
-        "id": 729
+        "id": 728
     },
     {
         "Titulo": "Espacios en Arquitectura IV.",
@@ -8027,7 +8016,7 @@
         "Editorial": "Arquitectos Editores Mexicanos.",
         "LCC": "NA 6214 M6 E785 2003 V.4",
         "Ubicacion": "(42, 0) Estantería 3 Repisa N",
-        "id": 730
+        "id": 729
     },
     {
         "Titulo": "Espacios en Arquitectura V.",
@@ -8038,7 +8027,7 @@
         "Editorial": "Arquitectos Editores Mexicanos.",
         "LCC": "NA 6214 M6 E785 2003 V.5",
         "Ubicacion": "(42.5, 0) Estantería 3 Repisa N",
-        "id": 731
+        "id": 730
     },
     {
         "Titulo": "Espacios en Arquitectura VI.",
@@ -8049,7 +8038,7 @@
         "Editorial": "Arquitectos Editores Mexicanos.",
         "LCC": "NA 6214 M6 E785 2004",
         "Ubicacion": "(42.5, 0) Estantería 3 Repisa N",
-        "id": 732
+        "id": 731
     },
     {
         "Titulo": "Nuevos espacios urbanos.",
@@ -8060,7 +8049,7 @@
         "Editorial": "GG",
         "LCC": "NA 6215 G4518 2002",
         "Ubicacion": "(42.5, 0) Estantería 3 Repisa N",
-        "id": 733
+        "id": 732
     },
     {
         "Titulo": "Architecture in Detail 02.",
@@ -8071,7 +8060,7 @@
         "Editorial": "Van Nostrand Reinhold.",
         "LCC": "NA 6220 M28",
         "Ubicacion": "1: (Oficina D-3) 2: (43, 5) Estantería 4 Repisa N",
-        "id": 734
+        "id": 733
     },
     {
         "Titulo": "The Heigths: Anatomy of a Skyscaper.",
@@ -8082,7 +8071,7 @@
         "Editorial": "Pendiente",
         "LCC": "NA 6230 A83 2011",
         "Ubicacion": "1:(Oficina D-3) 2: (43, 5)  Estantería 4 Repisa N",
-        "id": 735
+        "id": 734
     },
     {
         "Titulo": "Contemporary Corporate Architecture.",
@@ -8093,7 +8082,7 @@
         "Editorial": "Daab Books.",
         "LCC": "NA 6230 D33 2009",
         "Ubicacion": "1: (Oficina D-3) 2: (43, 5) Estantería 4 Repisa N",
-        "id": 736
+        "id": 735
     },
     {
         "Titulo": "Oficinas Offices: Arquitectura y Diseño.",
@@ -8104,7 +8093,7 @@
         "Editorial": "Könemann",
         "LCC": "NA 6230 M66 2003",
         "Ubicacion": "1: (Oficina D-3) 2: (43, 5) Estantería 4 Repisa N",
-        "id": 737
+        "id": 736
     },
     {
         "Titulo": "Architecture in Detail 04.",
@@ -8115,7 +8104,7 @@
         "Editorial": "Van Nostrand Reinhold.",
         "LCC": "NA 6474 R45 A23",
         "Ubicacion": "(43.5, 5) Estantería 4 Repisa N",
-        "id": 738
+        "id": 737
     },
     {
         "Titulo": "Cataluña Arte: Paisaje Arquitectura.",
@@ -8126,7 +8115,7 @@
         "Editorial": "Konemann.",
         "LCC": "NA 7100 B67 2001",
         "Ubicacion": "(44, 5) Estantería 4 Repisa N",
-        "id": 739
+        "id": 738
     },
     {
         "Titulo": "La arquitectura de la vivienda unifamiliar: manual del espacio doméstico.",
@@ -8137,7 +8126,7 @@
         "Editorial": "GG",
         "LCC": "NA 7110 C67 1999",
         "Ubicacion": "(45, 5) Estantería 4 Repisa N",
-        "id": 740
+        "id": 739
     },
     {
         "Titulo": "Dwellings.",
@@ -8148,7 +8137,7 @@
         "Editorial": "The Vernacular House World Wide.",
         "LCC": "NA 7110 O45",
         "Ubicacion": "(45.5, 5) Estantería 4 Repisa N",
-        "id": 741
+        "id": 740
     },
     {
         "Titulo": "The House Book.",
@@ -8159,7 +8148,7 @@
         "Editorial": "Phaidon.",
         "LCC": "NA 7110 P34 2001",
         "Ubicacion": "(46, 5) Estantería 4 Repisa N",
-        "id": 742
+        "id": 741
     },
     {
         "Titulo": "Proyectos Arquitectónicos: Casas Prototipo.",
@@ -8170,6 +8159,17 @@
         "Editorial": "trillas",
         "LCC": "NA 7115 C46 2005",
         "Ubicacion": "(46.5, 5) Estantería 4 Repisa N",
+        "id": 742
+    },
+    {
+        "Titulo": "Paver Project Designs for Amazing Outdoor Environment.",
+        "Autor": "Melissa Cardona.",
+        "ISBN": "0-7643-2345-8",
+        "Materia": "Áreas Peatonales.",
+        "Año": "2006",
+        "Editorial": "Schiffer.",
+        "LCC": "NA 7125 C37 2006",
+        "Ubicacion": "(46.7, 5) Estanteria 4 Repisa N",
         "id": 743
     },
     {
