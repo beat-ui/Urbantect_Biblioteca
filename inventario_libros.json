@@ -4389,17 +4389,6 @@
         "id": 399
     },
     {
-        "Titulo": "Why We Want You to be Rich.",
-        "Autor": "Donald J. Trump & Robert T. Kiyosaki.",
-        "ISBN": "1-933914-02-5",
-        "Materia": "Finanzas personales.",
-        "Año": "2006",
-        "Editorial": "Rich Press, Inc.",
-        "LCC": "HG 179 T78 2006",
-        "Ubicacion": "(19, 1) Estantería 2 Repisa H",
-        "id": 400
-    },
-    {
         "Titulo": "Rich Dad, Poor Dad.",
         "Autor": "Robert T. Kiyosaki.",
         "ISBN": "0-9643856-1-9",
@@ -4408,6 +4397,17 @@
         "Editorial": "TechPress, Inc.",
         "LCC": "HG 179 K565 Ej.1",
         "Ubicacion": "(18.5, 1) Estantería 2 Repisa H",
+        "id": 400
+    },
+    {
+        "Titulo": "Why We Want You to be Rich.",
+        "Autor": "Donald J. Trump & Robert T. Kiyosaki.",
+        "ISBN": "1-933914-02-5",
+        "Materia": "Finanzas personales.",
+        "Año": "2006",
+        "Editorial": "Rich Press, Inc.",
+        "LCC": "HG 179 T78 2006",
+        "Ubicacion": "(19, 1) Estantería 2 Repisa H",
         "id": 401
     },
     {
