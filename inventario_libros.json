@@ -6083,6 +6083,17 @@
         "id": 553
     },
     {
+        "Titulo": "New Classicism.",
+        "Autor": "Andreas Papadakis.",
+        "ISBN": "0-8478-1296-0",
+        "Materia": "Architecture.",
+        "Año": "1990",
+        "Editorial": "Rizzoli",
+        "LCC": "NA 682 P67 N49",
+        "Ubicacion": "(31, 3) Estantería 3 Repisa N",
+        "id": 554
+    },
+    {
         "Titulo": "1000 Architectural Details.",
         "Autor": "Álex Sánchez Vidiella.",
         "ISBN": "978-1-55407-783-0",
@@ -6091,7 +6102,7 @@
         "Editorial": "Firefly Book.",
         "LCC": "NA 687 V528 2010",
         "Ubicacion": "(31.3, 3) Estantería 3 Repisa N",
-        "id": 554
+        "id": 555
     },
     {
         "Titulo": "Practice of Architecture.",
@@ -6102,17 +6113,6 @@
         "Editorial": "Da Capo Press",
         "LCC": "NA 710 B46",
         "Ubicacion": "(31.5, 3) Estantería 3 Repisa N",
-        "id": 555
-    },
-    {
-        "Titulo": "New Classicism.",
-        "Autor": "Andreas Papadakis.",
-        "ISBN": "0-8478-1296-0",
-        "Materia": "Architecture.",
-        "Año": "1990",
-        "Editorial": "Rizzoli",
-        "LCC": "NA 682 P67 N49",
-        "Ubicacion": "(31, 3) Estantería 3 Repisa N",
         "id": 556
     },
     {
@@ -6908,6 +6908,17 @@
         "id": 628
     },
     {
+        "Titulo": "Yoga and Spiritual Retreats.",
+        "Autor": "Sibylle Kramer.",
+        "ISBN": "978-3-08768-194-7",
+        "Materia": "Retreat centers—Design and construction.",
+        "Año": "2015",
+        "Editorial": "BRAUN",
+        "LCC": "NA2542.36 .K73 2015",
+        "Ubicacion": "(42, 2) Estantería 3 Repisa N",
+        "id": 629
+    },
+    {
         "Titulo": "ECO REMODELING GREEN ARCHITECTURE.",
         "Autor": "Josep Maria Minguet.",
         "ISBN": "978-84-15223-54-2",
@@ -6916,17 +6927,6 @@
         "Editorial": "monsa.",
         "LCC": "NA 2542.36 M56 2012",
         "Ubicacion": "(42.5, 2) Estantería 3 Repisa N",
-        "id": 629
-    },
-    {
-        "Titulo": "The Image of the City.",
-        "Autor": "Kevin Lynch.",
-        "ISBN": "0-262-62001-4",
-        "Materia": "Urbanism.",
-        "Año": "1960",
-        "Editorial": "The MIT Press.",
-        "LCC": "NA 9108 L9",
-        "Ubicacion": "(43.5, 2)",
         "id": 630
     },
     {
@@ -7189,8 +7189,8 @@
         "Materia": "Architectural drawing-Sketchbooks.",
         "Año": "2011",
         "Editorial": "Metropolis Books.",
-        "LCC": "NA 2708 J66 2011",
-        "Ubicacion": "(34.8, 1)",
+        "LCC": "NA 2708 J66 2020",
+        "Ubicacion": "(34.8, 1) Estanteria 3 Repisa N",
         "id": 654
     },
     {
@@ -7249,7 +7249,7 @@
         "id": 659
     },
     {
-        "Titulo": "The Professional Practice od Architectural Working Drawing.",
+        "Titulo": "The Professional Practice of Architectural Working Drawing.",
         "Autor": "Nagy R. Bakhoum y Osamu A. Wakita",
         "ISBN": "978-11198-753-38",
         "Materia": "Architectural drawings-Practice and procedure.",
@@ -7288,7 +7288,7 @@
         "Materia": "Architectural drawing-Detailing.",
         "Año": "1977",
         "Editorial": "John Wiley & Sons.",
-        "LCC": "NA 2718 W34",
+        "LCC": "NA 2718 W3",
         "Ubicacion": "(39, 1)   Estantería 3 Repisa N",
         "id": 663
     },
@@ -7486,7 +7486,7 @@
         "Materia": "Architecture—Handbooks, manuals, etc.",
         "Año": "2003",
         "Editorial": "McGraw-Hill.",
-        "LCC": "NA 2750NG7 2003",
+        "LCC": "NA 2750 G7 2003",
         "Ubicacion": "(29.5, 0) Estantería 3 Repisa N",
         "id": 681
     },
@@ -8103,7 +8103,7 @@
         "Año": "1991",
         "Editorial": "Van Nostrand Reinhold.",
         "LCC": "NA 6474 R45 A23",
-        "Ubicacion": "(43.5, 5) Estantería 4 Repisa N",
+        "Ubicacion": "(43, 5) Estantería 4 Repisa N",
         "id": 737
     },
     {
@@ -8114,7 +8114,7 @@
         "Año": "2001",
         "Editorial": "Konemann.",
         "LCC": "NA 7100 B67 2001",
-        "Ubicacion": "(44, 5) Estantería 4 Repisa N",
+        "Ubicacion": "(43.5, 5) Estantería 4 Repisa N",
         "id": 738
     },
     {
@@ -8125,7 +8125,7 @@
         "Año": "1999",
         "Editorial": "GG",
         "LCC": "NA 7110 C67 1999",
-        "Ubicacion": "(45, 5) Estantería 4 Repisa N",
+        "Ubicacion": "(44, 5) Estantería 4 Repisa N",
         "id": 739
     },
     {
@@ -8136,7 +8136,7 @@
         "Año": "2003",
         "Editorial": "The Vernacular House World Wide.",
         "LCC": "NA 7110 O45",
-        "Ubicacion": "(45.5, 5) Estantería 4 Repisa N",
+        "Ubicacion": "(44.5, 5) Estantería 4 Repisa N",
         "id": 740
     },
     {
@@ -8147,7 +8147,7 @@
         "Año": "2001",
         "Editorial": "Phaidon.",
         "LCC": "NA 7110 P34 2001",
-        "Ubicacion": "(46, 5) Estantería 4 Repisa N",
+        "Ubicacion": "(45, 5) Estantería 4 Repisa N",
         "id": 741
     },
     {
@@ -8158,8 +8158,52 @@
         "Año": "2005",
         "Editorial": "trillas",
         "LCC": "NA 7115 C46 2005",
-        "Ubicacion": "(46.5, 5) Estantería 4 Repisa N",
+        "Ubicacion": "(45.5, 5) Estantería 4 Repisa N",
         "id": 742
+    },
+    {
+        "Titulo": "Cómo se construye una vivienda.",
+        "Autor": "J. L. Moia.",
+        "ISBN": "968-6085-009",
+        "Materia": "Arquitectura.",
+        "Año": "1977",
+        "Editorial": "GG",
+        "LCC": "NA 7115 M6",
+        "Ubicacion": "(45.9, 5) Estantería 4 Repisa N",
+        "id": 743
+    },
+    {
+        "Titulo": "Habitar la Luz.",
+        "Autor": "Gabriel Núñez Chávez.",
+        "ISBN": "970-6571-14-0",
+        "Materia": "Arquitectura doméstica.",
+        "Año": "2002",
+        "Editorial": "Editorial Agata.",
+        "LCC": "NA 7115.3 N85 2002",
+        "Ubicacion": "(46, 5) Estantería 4 Repisa N",
+        "id": 744
+    },
+    {
+        "Titulo": "Casa Vivienda Jardín.",
+        "Autor": "Neufert Neff.",
+        "ISBN": "968-887-367-5",
+        "Materia": "Arquitectura doméstica.",
+        "Año": "2002",
+        "Editorial": "GG",
+        "LCC": "NA 7115 N4818",
+        "Ubicacion": "(46.3, 5) Estantería 4 Repisa N",
+        "id": 745
+    },
+    {
+        "Titulo": "More not so Big solutions for your home.",
+        "Autor": "Sarah Susanka.",
+        "ISBN": "978-1-60085-148-3",
+        "Materia": "Arquitectura residencial-Remodelación y diseño de interiores.",
+        "Año": "2010",
+        "Editorial": "The Taunton Press.",
+        "LCC": "NA 7115 S873 2010",
+        "Ubicacion": "(46.5, 5) Estantería 4 Repisa N",
+        "id": 746
     },
     {
         "Titulo": "Paver Project Designs for Amazing Outdoor Environment.",
@@ -8170,50 +8214,6 @@
         "Editorial": "Schiffer.",
         "LCC": "NA 7125 C37 2006",
         "Ubicacion": "(46.7, 5) Estanteria 4 Repisa N",
-        "id": 743
-    },
-    {
-        "Titulo": "Cómo se construye una vivienda.",
-        "Autor": "J. L. Moia.",
-        "ISBN": "968-6085-009",
-        "Materia": "Arquitectura.",
-        "Año": "1977",
-        "Editorial": "GG",
-        "LCC": "NA 7115 M6",
-        "Ubicacion": "(47, 5) Estantería 4 Repisa N",
-        "id": 744
-    },
-    {
-        "Titulo": "Habitar la Luz.",
-        "Autor": "Gabriel Núñez Chávez.",
-        "ISBN": "970-6571-14-0",
-        "Materia": "Arquitectura doméstica.",
-        "Año": "2002",
-        "Editorial": "Editorial Agata.",
-        "LCC": "NA 7115.3 N85 2002",
-        "Ubicacion": "(47.2, 5) Estantería 4 Repisa N",
-        "id": 745
-    },
-    {
-        "Titulo": "Casa Vivienda Jardín.",
-        "Autor": "Neufert Neff.",
-        "ISBN": "968-887-367-5",
-        "Materia": "Arquitectura doméstica.",
-        "Año": "2002",
-        "Editorial": "GG",
-        "LCC": "NA 7115 N4818",
-        "Ubicacion": "(47.5, 5) Estantería 4 Repisa N",
-        "id": 746
-    },
-    {
-        "Titulo": "More not so Big solutions for your home.",
-        "Autor": "Sarah Susanka.",
-        "ISBN": "978-1-60085-148-3",
-        "Materia": "Arquitectura residencial-Remodelación y diseño de interiores.",
-        "Año": "2010",
-        "Editorial": "The Taunton Press.",
-        "LCC": "NA 7115 S873 2010",
-        "Ubicacion": "(47.8, 5) Estantería 4 Repisa N",
         "id": 747
     },
     {
@@ -9295,6 +9295,17 @@
         "id": 845
     },
     {
+        "Titulo": "The Image of the City.",
+        "Autor": "Kevin Lynch.",
+        "ISBN": "0-262-62001-4",
+        "Materia": "Urbanism.",
+        "Año": "1960",
+        "Editorial": "The MIT Press.",
+        "LCC": "NA 9108 L9",
+        "Ubicacion": "(43.5, 2)",
+        "id": 846
+    },
+    {
         "Titulo": "Happy Cities and Public Happines in Post-War Europe.",
         "Autor": "NAi Publishers.",
         "ISBN": "90-5662-408-3",
@@ -9303,7 +9314,7 @@
         "Editorial": "NAi Publishers.",
         "LCC": "NA 9200 W27 2004",
         "Ubicacion": "(44, 2) Estantería 4 Repisa N",
-        "id": 846
+        "id": 847
     },
     {
         "Titulo": "Urban Playground Spaces.",
@@ -9314,17 +9325,6 @@
         "Editorial": "monsa",
         "LCC": "NA 9375 U73 2011",
         "Ubicacion": "(44.5, 2) Estantería 4 Repisa N",
-        "id": 847
-    },
-    {
-        "Titulo": "Yoga and Spiritual Retreats.",
-        "Autor": "Sibylle Kramer.",
-        "ISBN": "978-3-08768-194-7",
-        "Materia": "Retreat centers—Design and construction.",
-        "Año": "2015",
-        "Editorial": "BRAUN",
-        "LCC": "NA2542.36 .K73 2015",
-        "Ubicacion": "(42, 2) Estantería 4 Repisa N",
         "id": 848
     },
     {
@@ -9801,17 +9801,6 @@
         "id": 891
     },
     {
-        "Titulo": "Cartooning.",
-        "Autor": "Hal Tollison.",
-        "ISBN": "0-929261-14-3",
-        "Materia": "Cartooning—Technique.",
-        "Año": "1989",
-        "Editorial": "Walter Foster Publishing, Inc.",
-        "LCC": "NC 1320 T625 1989",
-        "Ubicacion": "(55.4, 2) Estantería 4 Repisa N",
-        "id": 892
-    },
-    {
         "Titulo": "Cómo ser ilustrador.",
         "Autor": "Darrel Rees.",
         "ISBN": "978-84-92643-97-4",
@@ -9819,6 +9808,17 @@
         "Año": "2012",
         "Editorial": "Laurence KIng Publishing Ltd.",
         "LCC": "NC 1002 R44 2012",
+        "Ubicacion": "(55.4, 2) Estantería 4 Repisa N",
+        "id": 892
+    },
+    {
+        "Titulo": "Cartooning.",
+        "Autor": "Hal Tollison.",
+        "ISBN": "0-929261-14-3",
+        "Materia": "Cartooning—Technique.",
+        "Año": "1989",
+        "Editorial": "Walter Foster Publishing, Inc.",
+        "LCC": "NC 1320 T625 1989",
         "Ubicacion": "(55.5, 2) Estantería 4 Repisa N",
         "id": 893
     },
@@ -10643,7 +10643,7 @@
         "Materia": "Hotels-Decoration.",
         "Año": "2004",
         "Editorial": "teNeues.",
-        "LCC": "NK 2195 K85 2004",
+        "LCC": "NK 2195 K86 2004",
         "Ubicacion": "(50.7, 0) Estantería 4 Repisa N() Estantería 4 Repisa N",
         "id": 968
     },
