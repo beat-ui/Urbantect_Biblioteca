@@ -225,7 +225,6 @@ def dibujar_estanteria_svg(seccion, estanteria, nivel_y, pos_x, titulo_libro):
     svg += '</div>'
     return svg
 
-# ==================== ESTADO DE LA SESIÓN ====================
 if "libros" not in st.session_state:
     st.session_state.libros = cargar_datos()
 
@@ -241,7 +240,6 @@ if "mensaje_exito" not in st.session_state:
 if "libro_seleccionado_id" not in st.session_state:
     st.session_state.libro_seleccionado_id = None
 
-# ==================== ENCABEZADO ====================
 st.title("INVENTARIO DE LA BIBLIOTECA")
 
 col_a, col_b = st.columns([3, 1])
@@ -256,7 +254,6 @@ if st.session_state.mensaje_exito:
     st.success(st.session_state.mensaje_exito)
     st.session_state.mensaje_exito = None
 
-# ==================== BARRA LATERAL ====================
 with st.sidebar:
     st.header("Panel de Control")
 
@@ -313,7 +310,6 @@ with st.sidebar:
                         st.session_state.mensaje_exito = f"Libro '{titulo}' registrado correctamente."
                         st.rerun()
 
-# ==================== BÚSQUEDA ====================
 st.subheader("Búsqueda de Libros")
 
 col1, col2, col3 = st.columns([1, 3, 1])
@@ -332,7 +328,6 @@ with col3:
 
 termino_global = st.text_input("Búsqueda global (en todos los campos)", placeholder="Escribe aquí...")
 
-# ==================== FILTRADO ====================
 libros_filtrados = st.session_state.libros
 
 if termino:
@@ -350,7 +345,6 @@ if termino_global:
                 break
     libros_filtrados = resultados
 
-# ==================== TABLA ====================
 st.subheader(f"Libros Registrados ({len(libros_filtrados)} encontrados)")
 st.caption("Haz clic en una fila de la tabla para seleccionar un libro.")
 
@@ -410,7 +404,6 @@ if libros_filtrados:
 else:
     st.warning("No se encontraron libros.")
 
-# ==================== ACCIONES SOBRE LIBRO SELECCIONADO ====================
 libro_sel = None
 if st.session_state.libro_seleccionado_id is not None:
     for l in st.session_state.libros:
@@ -436,7 +429,7 @@ if libro_sel:
         titulo_libro=libro_sel.get("Titulo", "")
     )
     st.markdown(svg_html, unsafe_allow_html=True)
-    # --------------------------------------------------------------
+   
 
     if st.session_state.modo == "Consultar":
         col1, col2 = st.columns([1, 1])
@@ -528,7 +521,6 @@ if libro_sel:
         if hay_filtros:
             st.info("Para usar el ordenamiento manual, primero quita los filtros de búsqueda (deja los campos vacíos y presiona 'Mostrar Todos').")
 
-# ==================== FORMULARIO DE EDICIÓN ====================
 if st.session_state.libro_en_edicion:
     st.divider()
     st.subheader("Editando libro")
@@ -591,7 +583,6 @@ if st.session_state.libro_en_edicion:
             st.session_state.libro_en_edicion = None
             st.rerun()
 
-# ==================== EXPORTAR ====================
 st.divider()
 if st.button("Exportar/Guardar JSON"):
     if guardar_datos(st.session_state.libros):
