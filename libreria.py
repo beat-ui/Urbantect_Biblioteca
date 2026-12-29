@@ -71,60 +71,81 @@ def encontrar_posicion_por_lcc(nuevo_libro, libros):
 # ==================== VISUALIZADOR DE ESTANTERÍA ====================
 def parsear_ubicacion(texto_ubicacion):
     """
-    Intenta extraer: (seccion, estanteria, nivel_y, posicion_x)
-    Soporta ejemplos como: "E3 S1 X4 Y2", "Estanteria 3, Seccion B, (4, 2)", "S:A E:2 X:4 Y:3"
+    Extrae: (seccion, estanteria, nivel_y, posicion_x)
+    Soporta decimales en X (ej. 30.5), Y de 0 a 4, y formatos como:
+    "(30.5, 4)", "S:A E:3 X:30.5 Y:0", "Estanteria 3, (30.5, 4)"
     """
     if not texto_ubicacion:
         return "?", "?", None, None
-    
+
     txt = str(texto_ubicacion).upper()
-    
+
     # Buscar Sección (ej. S1, S:B, SECCION A)
     match_sec = re.search(r'(?:SECCI[OÓ]N|SEC|S)\s*[:=-]?\s*([A-Z0-9]+)', txt)
     seccion = match_sec.group(1) if match_sec else "General"
-    
-    # Buscar Estantería (ej. E2, EST 2, ESTANTERIA 2)
-    match_est = re.search(r'(?:ESTANTER[IÍ]A|ESTANTE|EST|E)\s*[:=-]?\s*(\d+)', txt)
-    estanteria = match_est.group(1) if match_est else "?"
-    
-    # Buscar Y (Nivel: 1 al 5) y X (Posición en la repisa)
-    match_y = re.search(r'(?:NIVEL|Y)\s*[:=-]?\s*(\d+)', txt)
-    match_x = re.search(r'(?:POS|X)\s*[:=-]?\s*(\d+)', txt)
-    
-    y = int(match_y.group(1)) if match_y else None
-    x = int(match_x.group(1)) if match_x else None
-    
-    # Si no encontró X/Y con letra, buscar patrón de coordenadas (x,y)
-    if x is None or y is None:
-        match_coord = re.search(r'\(?\s*(\d+)\s*,\s*(\d+)\s*\)?', txt)
-        if match_coord:
-            x = int(match_coord.group(1))
-            y = int(match_coord.group(2))
-            
-    return seccion, estanteria, y, x
 
-def dibujar_estanteria_svg(seccion, estanteria, nivel_y, pos_x, titulo_libro, max_x=10):
-    """Genera un SVG limpio de una estantería de 5 niveles señalando (X, Y)."""
-    ancho = 620
-    alto = 340
-    margen_izq = 70
+    # Buscar Estantería (ej. E3, EST 3, ESTANTERIA 3)
+    match_est = re.search(r'(?:ESTANTER[IÍ]A|ESTANTE|EST|E)\s*[:=-]?\s*(\d+)', txt)
+    estanteria = int(match_est.group(1)) if match_est else None
+
+    # Buscar X (acepta decimales) e Y (entero 0 a 4)
+    match_x = re.search(r'(?:POS|X)\s*[:=-]?\s*(\d+(?:\.\d+)?)', txt)
+    match_y = re.search(r'(?:NIVEL|Y)\s*[:=-]?\s*(\d+)', txt)
+
+    x = float(match_x.group(1)) if match_x else None
+    y = int(match_y.group(1)) if match_y else None
+
+    # Si no encontró X/Y con letra, buscar patrón de coordenadas (x, y)
+    if x is None or y is None:
+        match_coord = re.search(r'\(?\s*(\d+(?:\.\d+)?)\s*,\s*(\d+)\s*\)?', txt)
+        if match_coord:
+            x = float(match_coord.group(1))
+            y = int(match_coord.group(2))
+
+    # Si no especificaron estantería pero sí hay X, calcularla automáticamente
+    if estanteria is None and x is not None and x >= 1:
+        estanteria = int((x - 1) // 14) + 1
+
+    estanteria_str = str(estanteria) if estanteria is not None else "?"
+    return seccion, estanteria_str, y, x
+
+def dibujar_estanteria_svg(seccion, estanteria, nivel_y, pos_x, titulo_libro):
+    """Genera un SVG de estantería de 5 niveles (Y: 0 a 4) con 14 libros por nivel."""
+    ancho = 760
+    alto = 350
+    margen_izq = 80
     margen_sup = 55
-    ancho_estante = 480
+    ancho_estante = 640
     alto_nivel = 50
-    
-    # Validar que Y esté entre 1 y 5 (1 = abajo, 5 = arriba)
-    y_valido = nivel_y if (nivel_y is not None and 1 <= nivel_y <= 5) else None
-    x_valido = pos_x if (pos_x is not None and 1 <= pos_x <= max_x) else None
+    libros_por_nivel = 14
+
+    # Determinar el rango de X según la estantería (1-14, 15-28, 29-42, 43-56, 57-70, 71-84...)
+    try:
+        num_est = int(estanteria)
+        x_inicio = (num_est - 1) * libros_por_nivel + 1
+    except (ValueError, TypeError):
+        num_est = 1
+        x_inicio = 1
+    x_fin = x_inicio + libros_por_nivel - 1
+
+    # Validar Y (0 a 4, donde 0 es el nivel de abajo y 4 el de arriba)
+    y_valido = nivel_y if (nivel_y is not None and 0 <= nivel_y <= 4) else None
+
+    # Validar X dentro del rango de esa estantería (permite decimales como 30.5)
+    x_en_rango = (pos_x is not None and x_inicio - 0.5 <= pos_x <= x_fin + 0.5)
+
+    # Formatear X para mostrar sin ".0" si es entero
+    x_texto = f"{pos_x:g}" if pos_x is not None else "?"
 
     svg = f'''
-    <div style="font-family: sans-serif; background: #f8f9fa; border: 1px solid #ddd; border-radius: 10px; padding: 15px; max-width: 660px; margin: 10px 0;">
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; border-bottom: 2px solid #e9ecef; padding-bottom: 8px;">
+    <div style="font-family: sans-serif; background: #f8f9fa; border: 1px solid #ddd; border-radius: 10px; padding: 15px; max-width: 780px; margin: 10px 0;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; border-bottom: 2px solid #e9ecef; padding-bottom: 8px; flex-wrap: wrap; gap: 8px;">
         <div>
           <span style="background: #1f77b4; color: white; padding: 3px 8px; border-radius: 4px; font-weight: bold; font-size: 13px;">SECCIÓN {seccion}</span>
-          <span style="background: #2ca02c; color: white; padding: 3px 8px; border-radius: 4px; font-weight: bold; font-size: 13px; margin-left: 6px;">ESTANTERÍA #{estanteria}</span>
+          <span style="background: #2ca02c; color: white; padding: 3px 8px; border-radius: 4px; font-weight: bold; font-size: 13px; margin-left: 6px;">ESTANTERÍA #{estanteria} ({x_inicio}-{x_fin})</span>
         </div>
         <div style="font-size: 13px; color: #333;">
-          <b>Coordenadas:</b> X={pos_x if pos_x is not None else '?'}, Y={nivel_y if nivel_y is not None else '?'}
+          <b>Coordenadas:</b> X={x_texto}, Y={nivel_y if nivel_y is not None else '?'}
         </div>
       </div>
 
@@ -133,56 +154,72 @@ def dibujar_estanteria_svg(seccion, estanteria, nivel_y, pos_x, titulo_libro, ma
         <rect x="{margen_izq}" y="{margen_sup - 10}" width="{ancho_estante}" height="{alto_nivel * 5 + 20}" fill="#fdf6e3" stroke="#8b5a2b" stroke-width="10" rx="4"/>
     '''
 
-    # Dibujar los 5 niveles (de arriba hacia abajo: 5, 4, 3, 2, 1)
+    ancho_espacio = ancho_estante / libros_por_nivel
+
+    # Dibujar los 5 niveles de arriba hacia abajo: 4, 3, 2, 1, 0
     for idx in range(5):
-        nivel_actual = 5 - idx
+        nivel_actual = 4 - idx
         y_pos = margen_sup + (idx * alto_nivel)
-        
-        # Etiqueta del nivel (Eje Y)
+
+        # Etiqueta del nivel (Eje Y: 0 a 4)
         color_lbl = "#d62728" if nivel_actual == y_valido else "#555"
         peso_lbl = "bold" if nivel_actual == y_valido else "normal"
-        svg += f'<text x="{margen_izq - 18}" y="{y_pos + 30}" font-size="13" font-weight="{peso_lbl}" fill="{color_lbl}" text-anchor="end">Nivel {nivel_actual}</text>'
-        
+        svg += f'<text x="{margen_izq - 16}" y="{y_pos + 30}" font-size="13" font-weight="{peso_lbl}" fill="{color_lbl}" text-anchor="end">Nivel {nivel_actual}</text>'
+
         # Repisa horizontal
         svg += f'<line x1="{margen_izq}" y1="{y_pos + alto_nivel}" x2="{margen_izq + ancho_estante}" y2="{y_pos + alto_nivel}" stroke="#8b5a2b" stroke-width="6"/>'
-        
-        # Dibujar libros decorativos / espacios (Eje X)
-        ancho_espacio = ancho_estante / max_x
-        for pos_actual in range(1, max_x + 1):
-            x_libro = margen_izq + ((pos_actual - 1) * ancho_espacio) + 6
-            ancho_libro = ancho_espacio - 12
-            
-            # ¿Es el libro buscado?
-            if nivel_actual == y_valido and pos_actual == x_valido:
-                # Libro resaltado en rojo/naranja
+
+        # Dibujar los 14 libros de relleno de la repisa
+        for col in range(libros_por_nivel):
+            num_x = x_inicio + col
+            x_libro = margen_izq + (col * ancho_espacio) + 4
+            ancho_libro = ancho_espacio - 8
+
+            # Si coincide exacto con entero
+            es_entero_exacto = (
+                nivel_actual == y_valido
+                and x_en_rango
+                and abs(pos_x - num_x) < 0.01
+            )
+
+            if es_entero_exacto:
                 svg += f'''
                 <rect x="{x_libro}" y="{y_pos + 6}" width="{ancho_libro}" height="{alto_nivel - 9}" fill="#ff4b4b" stroke="#990000" stroke-width="2" rx="2"/>
-                <circle cx="{x_libro + ancho_libro/2}" cy="{y_pos + 24}" r="4" fill="white"/>
-                '''
-                # Flecha indicadora superior
-                svg += f'''
+                <circle cx="{x_libro + ancho_libro/2}" cy="{y_pos + 24}" r="3.5" fill="white"/>
                 <polygon points="{x_libro + ancho_libro/2 - 6},{y_pos - 2} {x_libro + ancho_libro/2 + 6},{y_pos - 2} {x_libro + ancho_libro/2},{y_pos + 5}" fill="#ff4b4b"/>
                 '''
             else:
-                # Libro de relleno gris/azul claro
                 svg += f'<rect x="{x_libro}" y="{y_pos + 12}" width="{ancho_libro}" height="{alto_nivel - 15}" fill="#d0d7de" stroke="#aeb8c2" stroke-width="1" rx="2"/>'
 
-    # Etiquetas del Eje X (Posiciones 1..max_x en la parte inferior)
-    for pos_actual in range(1, max_x + 1):
-        x_centro = margen_izq + ((pos_actual - 1) * (ancho_estante / max_x)) + (ancho_estante / (max_x * 2))
-        color_x = "#d62728" if pos_actual == x_valido else "#666"
-        peso_x = "bold" if pos_actual == x_valido else "normal"
-        svg += f'<text x="{x_centro}" y="{margen_sup + alto_nivel * 5 + 32}" font-size="12" font-weight="{peso_x}" fill="{color_x}" text-anchor="middle">{pos_actual}</text>'
+        # Si X tiene decimal (ej. 30.5), dibujar marcador rojo entre los dos libros
+        if nivel_actual == y_valido and x_en_rango and (pos_x % 1 != 0):
+            offset = (pos_x - x_inicio) + 0.5
+            x_centro = margen_izq + (offset * ancho_espacio)
+            ancho_marc = ancho_espacio * 0.45
+            svg += f'''
+            <rect x="{x_centro - ancho_marc/2}" y="{y_pos + 5}" width="{ancho_marc}" height="{alto_nivel - 8}" fill="#ff4b4b" stroke="#990000" stroke-width="2" rx="2"/>
+            <circle cx="{x_centro}" cy="{y_pos + 23}" r="3" fill="white"/>
+            <polygon points="{x_centro - 6},{y_pos - 3} {x_centro + 6},{y_pos - 3} {x_centro},{y_pos + 4}" fill="#ff4b4b"/>
+            '''
 
-    svg += f'<text x="{margen_izq + ancho_estante/2}" y="{alto - 2}" font-size="12" font-weight="bold" fill="#444" text-anchor="middle">Posición (Eje X)</text>'
+    # Etiquetas del Eje X (rango exacto de la estantería: ej. 29 al 42)
+    for col in range(libros_por_nivel):
+        num_x = x_inicio + col
+        x_centro = margen_izq + (col * ancho_espacio) + (ancho_espacio / 2)
+        cerca = (pos_x is not None and abs(pos_x - num_x) <= 0.5)
+        color_x = "#d62728" if cerca else "#666"
+        peso_x = "bold" if cerca else "normal"
+        svg += f'<text x="{x_centro}" y="{margen_sup + alto_nivel * 5 + 30}" font-size="12" font-weight="{peso_x}" fill="{color_x}" text-anchor="middle">{num_x}</text>'
+
+    svg += f'<text x="{margen_izq + ancho_estante/2}" y="{alto - 6}" font-size="12" font-weight="bold" fill="#444" text-anchor="middle">Posición en Estantería #{estanteria} (Eje X: {x_inicio}–{x_fin})</text>'
     svg += '</svg>'
-    
-    # Pie con el título
-    if y_valido is not None and x_valido is not None:
-        svg += f'<div style="margin-top: 8px; font-size: 13px; color: #333;">📍 <b>Ubicación visual:</b> {titulo_libro} está en el bloque rojo (<b>Nivel {y_valido}, Posición {x_valido}</b>).</div>'
+
+    # Pie informativo
+    if y_valido is not None and x_en_rango:
+        svg += f'<div style="margin-top: 8px; font-size: 13px; color: #333;">📍 <b>Ubicación visual:</b> {titulo_libro} está en el marcador rojo (<b>Nivel Y={y_valido}, Posición X={x_texto}</b> en la Estantería #{estanteria}).</div>'
     else:
-        svg += f'<div style="margin-top: 8px; font-size: 12px; color: #b45309;">⚠️ No se detectaron coordenadas exactas (X, Y) en el texto de ubicación. Usa un formato como: <code>S:A E:2 X:4 Y:3</code></div>'
-        
+        svg += f'<div style="margin-top: 8px; font-size: 12px; color: #b45309;">⚠️ Coordenadas fuera de rango o no detectadas. Niveles válidos: <b>Y de 0 a 4</b>. Ejemplo: <code>(30.5, 4)</code> o <code>S:A E:3 X:30.5 Y:0</code></div>'
+
     svg += '</div>'
     return svg
 
@@ -245,7 +282,7 @@ with st.sidebar:
             materia = st.text_input("Materia")
             anio = st.text_input("Año")
             editorial = st.text_input("Editorial")
-            ubicacion = st.text_input("Ubicación", placeholder="Ej: S:A E:2 X:4 Y:3")
+            ubicacion = st.text_input("Ubicación", placeholder="Ej: S:A E:3 X:30.5 Y:0")
 
             submitted = st.form_submit_button("Registrar Libro")
 
@@ -388,16 +425,15 @@ if libro_sel:
     st.markdown("##### Mapa de ubicación en estantería")
     texto_ubi = libro_sel.get("Ubicacion", "")
     sec, est, y_lvl, x_pos = parsear_ubicacion(texto_ubi)
-    
+
     svg_html = dibujar_estanteria_svg(
         seccion=sec,
         estanteria=est,
         nivel_y=y_lvl,
         pos_x=x_pos,
-        titulo_libro=libro_sel.get("Titulo", ""),
-        max_x=10
+        titulo_libro=libro_sel.get("Titulo", "")
     )
-    components.html(svg_html, height=440)
+    components.html(svg_html, height=450)
     # ----------------------------
 
     if st.session_state.modo == "Consultar":
