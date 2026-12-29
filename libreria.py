@@ -4,15 +4,12 @@ import os
 import re
 from streamlit_js_eval import streamlit_js_eval
 
-# ==================== CONFIGURACIÓN DE PÁGINA ====================
 st.set_page_config(
     page_title="Libreria Urbantect",
     layout="wide",
     initial_sidebar_state="expanded"
 )
 
-
-# ==================== FUNCIONES DE ARCHIVO ====================
 def obtener_ruta_app():
     return os.path.dirname(os.path.abspath(__file__))
 
@@ -37,7 +34,6 @@ def guardar_datos(libros):
         st.error(f"Error al guardar: {e}")
         return False
 
-# ==================== ORDENAMIENTO LCC ====================
 def ordenar_lcc(lcc):
     if not lcc:
         return ("", 0, "", 0, 0)
@@ -67,10 +63,9 @@ def encontrar_posicion_por_lcc(nuevo_libro, libros):
             return i
     return len(libros)
 
-# ==================== VISUALIZADOR DE ESTANTERÍA ====================
 def parsear_ubicacion(texto_ubicacion):
     """
-    Extrae: (seccion, estanteria, nivel_y, posicion_x)
+    seccion, estanteria, nivel_y, posicion_x
     Soporta rangos en sección (L-N, C-G, J-K), decimales en X (ej. 36.5), Y de 0 a 5,
     y formatos como: "(30.5, 5)", "Sección L-N, Estantería 3, (36.5, 0)", "S:A E:3 X:30.5 Y:0"
     """
@@ -112,19 +107,19 @@ def parsear_ubicacion(texto_ubicacion):
 
 def dibujar_estanteria_svg(seccion, estanteria, nivel_y, pos_x, titulo_libro):
     """
-    Genera un SVG de estantería de 6 niveles (Y: 0 a 5) con 14 libros por nivel.
-    Diseño adaptable automáticamente a modo claro y modo oscuro de Streamlit.
+    (5 niveles) con 14 libros por c/u.
+    diseño cambia según el modo que se tenga
     """
-    ancho = 760
-    alto = 425
+    ancho = 425
+    alto = 760
     margen_izq = 80
     margen_sup = 30
     ancho_estante = 640
     alto_nivel = 50
-    num_niveles = 6       # Niveles: 0, 1, 2, 3, 4, 5
+    num_niveles = 6       # 0, 1, 2, 3, 4, 5
     libros_por_nivel = 14
 
-    # Determinar el rango de X según la estantería (1-14, 15-28, 29-42, 43-56, 57-70, 71-84...)
+    # Determinar el rango de X según la estantería (1-14, 15-28, 29-42, 43-56, 57-70, 71-84)
     try:
         num_est = int(estanteria)
         x_inicio = (num_est - 1) * libros_por_nivel + 1
@@ -223,7 +218,7 @@ def dibujar_estanteria_svg(seccion, estanteria, nivel_y, pos_x, titulo_libro):
 
     # Pie informativo
     if y_valido is not None and x_en_rango:
-        svg += f'<div style="margin-top: 10px; font-size: 13px; color: var(--text-color, inherit);">📍 <b>Ubicación visual:</b> {titulo_libro} está en el marcador rojo (<b>Nivel Y={y_valido}, Posición X={x_texto}</b> en la Estantería #{estanteria}).</div>'
+        svg += f'<div style="margin-top: 10px; font-size: 13px; color: var(--text-color, inherit);"> <b>Ubicación visual:</b> {titulo_libro} está en el marcador rojo (<b>Nivel Y={y_valido}, Posición X={x_texto}</b> en la Estantería #{estanteria}).</div>'
     else:
         svg += '<div style="margin-top: 10px; font-size: 12px; color: #f59e0b;">⚠️ Coordenadas fuera de rango o no detectadas. Niveles válidos: <b>Y de 0 a 5</b>. Ejemplo: <code>(30.5, 5)</code> o <code>S:L-N E:3 X:30.5 Y:0</code></div>'
 
