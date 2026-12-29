@@ -1,4 +1,5 @@
 import streamlit as st
+import streamlit.components.v1 as components
 import json
 import os
 import re
@@ -67,6 +68,124 @@ def encontrar_posicion_por_lcc(nuevo_libro, libros):
             return i
     return len(libros)
 
+# ==================== VISUALIZADOR DE ESTANTERÍA ====================
+def parsear_ubicacion(texto_ubicacion):
+    """
+    Intenta extraer: (seccion, estanteria, nivel_y, posicion_x)
+    Soporta ejemplos como: "E3 S1 X4 Y2", "Estanteria 3, Seccion B, (4, 2)", "S:A E:2 X:4 Y:3"
+    """
+    if not texto_ubicacion:
+        return "?", "?", None, None
+    
+    txt = str(texto_ubicacion).upper()
+    
+    # Buscar Sección (ej. S1, S:B, SECCION A)
+    match_sec = re.search(r'(?:SECCI[OÓ]N|SEC|S)\s*[:=-]?\s*([A-Z0-9]+)', txt)
+    seccion = match_sec.group(1) if match_sec else "General"
+    
+    # Buscar Estantería (ej. E2, EST 2, ESTANTERIA 2)
+    match_est = re.search(r'(?:ESTANTER[IÍ]A|ESTANTE|EST|E)\s*[:=-]?\s*(\d+)', txt)
+    estanteria = match_est.group(1) if match_est else "?"
+    
+    # Buscar Y (Nivel: 1 al 5) y X (Posición en la repisa)
+    match_y = re.search(r'(?:NIVEL|Y)\s*[:=-]?\s*(\d+)', txt)
+    match_x = re.search(r'(?:POS|X)\s*[:=-]?\s*(\d+)', txt)
+    
+    y = int(match_y.group(1)) if match_y else None
+    x = int(match_x.group(1)) if match_x else None
+    
+    # Si no encontró X/Y con letra, buscar patrón de coordenadas (x,y)
+    if x is None or y is None:
+        match_coord = re.search(r'\(?\s*(\d+)\s*,\s*(\d+)\s*\)?', txt)
+        if match_coord:
+            x = int(match_coord.group(1))
+            y = int(match_coord.group(2))
+            
+    return seccion, estanteria, y, x
+
+def dibujar_estanteria_svg(seccion, estanteria, nivel_y, pos_x, titulo_libro, max_x=10):
+    """Genera un SVG limpio de una estantería de 5 niveles señalando (X, Y)."""
+    ancho = 620
+    alto = 340
+    margen_izq = 70
+    margen_sup = 55
+    ancho_estante = 480
+    alto_nivel = 50
+    
+    # Validar que Y esté entre 1 y 5 (1 = abajo, 5 = arriba)
+    y_valido = nivel_y if (nivel_y is not None and 1 <= nivel_y <= 5) else None
+    x_valido = pos_x if (pos_x is not None and 1 <= pos_x <= max_x) else None
+
+    svg = f'''
+    <div style="font-family: sans-serif; background: #f8f9fa; border: 1px solid #ddd; border-radius: 10px; padding: 15px; max-width: 660px; margin: 10px 0;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; border-bottom: 2px solid #e9ecef; padding-bottom: 8px;">
+        <div>
+          <span style="background: #1f77b4; color: white; padding: 3px 8px; border-radius: 4px; font-weight: bold; font-size: 13px;">SECCIÓN {seccion}</span>
+          <span style="background: #2ca02c; color: white; padding: 3px 8px; border-radius: 4px; font-weight: bold; font-size: 13px; margin-left: 6px;">ESTANTERÍA #{estanteria}</span>
+        </div>
+        <div style="font-size: 13px; color: #333;">
+          <b>Coordenadas:</b> X={pos_x if pos_x is not None else '?'}, Y={nivel_y if nivel_y is not None else '?'}
+        </div>
+      </div>
+
+      <svg width="100%" viewBox="0 0 {ancho} {alto}" xmlns="http://www.w3.org/2000/svg">
+        <!-- Marco exterior de madera -->
+        <rect x="{margen_izq}" y="{margen_sup - 10}" width="{ancho_estante}" height="{alto_nivel * 5 + 20}" fill="#fdf6e3" stroke="#8b5a2b" stroke-width="10" rx="4"/>
+    '''
+
+    # Dibujar los 5 niveles (de arriba hacia abajo: 5, 4, 3, 2, 1)
+    for idx in range(5):
+        nivel_actual = 5 - idx
+        y_pos = margen_sup + (idx * alto_nivel)
+        
+        # Etiqueta del nivel (Eje Y)
+        color_lbl = "#d62728" if nivel_actual == y_valido else "#555"
+        peso_lbl = "bold" if nivel_actual == y_valido else "normal"
+        svg += f'<text x="{margen_izq - 18}" y="{y_pos + 30}" font-size="13" font-weight="{peso_lbl}" fill="{color_lbl}" text-anchor="end">Nivel {nivel_actual}</text>'
+        
+        # Repisa horizontal
+        svg += f'<line x1="{margen_izq}" y1="{y_pos + alto_nivel}" x2="{margen_izq + ancho_estante}" y2="{y_pos + alto_nivel}" stroke="#8b5a2b" stroke-width="6"/>'
+        
+        # Dibujar libros decorativos / espacios (Eje X)
+        ancho_espacio = ancho_estante / max_x
+        for pos_actual in range(1, max_x + 1):
+            x_libro = margen_izq + ((pos_actual - 1) * ancho_espacio) + 6
+            ancho_libro = ancho_espacio - 12
+            
+            # ¿Es el libro buscado?
+            if nivel_actual == y_valido and pos_actual == x_valido:
+                # Libro resaltado en rojo/naranja
+                svg += f'''
+                <rect x="{x_libro}" y="{y_pos + 6}" width="{ancho_libro}" height="{alto_nivel - 9}" fill="#ff4b4b" stroke="#990000" stroke-width="2" rx="2"/>
+                <circle cx="{x_libro + ancho_libro/2}" cy="{y_pos + 24}" r="4" fill="white"/>
+                '''
+                # Flecha indicadora superior
+                svg += f'''
+                <polygon points="{x_libro + ancho_libro/2 - 6},{y_pos - 2} {x_libro + ancho_libro/2 + 6},{y_pos - 2} {x_libro + ancho_libro/2},{y_pos + 5}" fill="#ff4b4b"/>
+                '''
+            else:
+                # Libro de relleno gris/azul claro
+                svg += f'<rect x="{x_libro}" y="{y_pos + 12}" width="{ancho_libro}" height="{alto_nivel - 15}" fill="#d0d7de" stroke="#aeb8c2" stroke-width="1" rx="2"/>'
+
+    # Etiquetas del Eje X (Posiciones 1..max_x en la parte inferior)
+    for pos_actual in range(1, max_x + 1):
+        x_centro = margen_izq + ((pos_actual - 1) * (ancho_estante / max_x)) + (ancho_estante / (max_x * 2))
+        color_x = "#d62728" if pos_actual == x_valido else "#666"
+        peso_x = "bold" if pos_actual == x_valido else "normal"
+        svg += f'<text x="{x_centro}" y="{margen_sup + alto_nivel * 5 + 32}" font-size="12" font-weight="{peso_x}" fill="{color_x}" text-anchor="middle">{pos_actual}</text>'
+
+    svg += f'<text x="{margen_izq + ancho_estante/2}" y="{alto - 2}" font-size="12" font-weight="bold" fill="#444" text-anchor="middle">Posición (Eje X)</text>'
+    svg += '</svg>'
+    
+    # Pie con el título
+    if y_valido is not None and x_valido is not None:
+        svg += f'<div style="margin-top: 8px; font-size: 13px; color: #333;">📍 <b>Ubicación visual:</b> {titulo_libro} está en el bloque rojo (<b>Nivel {y_valido}, Posición {x_valido}</b>).</div>'
+    else:
+        svg += f'<div style="margin-top: 8px; font-size: 12px; color: #b45309;">⚠️ No se detectaron coordenadas exactas (X, Y) en el texto de ubicación. Usa un formato como: <code>S:A E:2 X:4 Y:3</code></div>'
+        
+    svg += '</div>'
+    return svg
+
 # ==================== ESTADO DE LA SESIÓN ====================
 if "libros" not in st.session_state:
     st.session_state.libros = cargar_datos()
@@ -126,7 +245,7 @@ with st.sidebar:
             materia = st.text_input("Materia")
             anio = st.text_input("Año")
             editorial = st.text_input("Editorial")
-            ubicacion = st.text_input("Ubicación")
+            ubicacion = st.text_input("Ubicación", placeholder="Ej: S:A E:2 X:4 Y:3")
 
             submitted = st.form_submit_button("Registrar Libro")
 
@@ -265,6 +384,22 @@ if libro_sel:
     st.subheader("Acciones sobre el libro seleccionado")
     st.info(f"Seleccionado: **{libro_sel.get('Titulo', '')}** — {libro_sel.get('Autor', '')}")
 
+    # --- DEMOSTRACIÓN GRÁFICA ---
+    st.markdown("##### Mapa de ubicación en estantería")
+    texto_ubi = libro_sel.get("Ubicacion", "")
+    sec, est, y_lvl, x_pos = parsear_ubicacion(texto_ubi)
+    
+    svg_html = dibujar_estanteria_svg(
+        seccion=sec,
+        estanteria=est,
+        nivel_y=y_lvl,
+        pos_x=x_pos,
+        titulo_libro=libro_sel.get("Titulo", ""),
+        max_x=10
+    )
+    components.html(svg_html, height=440)
+    # ----------------------------
+
     if st.session_state.modo == "Consultar":
         col1, col2 = st.columns([1, 1])
         with col1:
@@ -394,7 +529,6 @@ if st.session_state.libro_en_edicion:
                     "id": libro.get("id")
                 }
 
-                # === AQUÍ ESTÁ EL CAMBIO CLAVE ===
                 # Solo reordenar si el LCC cambió. Si no, mantiene la posición.
                 lcc_cambio = libro_actualizado["LCC"] != libro.get("LCC", "")
 
