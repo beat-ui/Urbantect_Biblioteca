@@ -110,12 +110,12 @@ def dibujar_estanteria_svg(seccion, estanteria, nivel_y, pos_x, titulo_libro):
     (5 niveles) con 14 libros por c/u.
     diseño cambia según el modo que se tenga
     """
-    ancho = 425
-    alto = 760
-    margen_izq = 80
+    ancho = 560
+    alto = 665
+    margen_izq = 75
     margen_sup = 30
-    ancho_estante = 640
-    alto_nivel = 50
+    ancho_estante = 445
+    alto_nivel = 90
     num_niveles = 6       # 0, 1, 2, 3, 4, 5
     libros_por_nivel = 14
 
