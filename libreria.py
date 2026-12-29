@@ -71,19 +71,19 @@ def encontrar_posicion_por_lcc(nuevo_libro, libros):
 def parsear_ubicacion(texto_ubicacion):
     """
     Extrae: (seccion, estanteria, nivel_y, posicion_x)
-    Soporta decimales en X (ej. 36.5), Y de 0 a 5, y formatos como:
-    "(30.5, 5)", "S:A E:3 X:30.5 Y:0", "Estanteria 3, (36.5, 0)"
+    Soporta rangos en sección (L-N, C-G, J-K), decimales en X (ej. 36.5), Y de 0 a 5,
+    y formatos como: "(30.5, 5)", "Sección L-N, Estantería 3, (36.5, 0)", "S:A E:3 X:30.5 Y:0"
     """
     if not texto_ubicacion:
         return "General", "?", None, None
 
     txt = str(texto_ubicacion).upper()
 
-    # Buscar Sección usando \b para NO confundir con la "S" de "ESTANTERIA"
-    match_sec = re.search(r'\b(?:SECCI[OÓ]N|SEC|S)\s*[:=-]\s*([A-Z0-9]+)\b', txt)
+    # Buscar Sección (soporta simples como "A", "1" o rangos como "L-N", "C-G", "J-K")
+    match_sec = re.search(r'\b(?:SECCI[OÓ]N|SEC|S)\s*[:=-]\s*([A-Z0-9]+(?:\s*-\s*[A-Z0-9]+)?)\b', txt)
     if not match_sec:
-        match_sec = re.search(r'\b(?:SECCI[OÓ]N|SEC)\s+([A-Z0-9]+)\b', txt)
-    seccion = match_sec.group(1) if match_sec else "General"
+        match_sec = re.search(r'\b(?:SECCI[OÓ]N|SEC)\s+([A-Z0-9]+(?:\s*-\s*[A-Z0-9]+)?)\b', txt)
+    seccion = re.sub(r'\s+', '', match_sec.group(1)) if match_sec else "General"
 
     # Buscar Estantería (ej. E3, EST 3, ESTANTERIA 3)
     match_est = re.search(r'\b(?:ESTANTER[IÍ]A|ESTANTE|EST|E)\s*[:=-]?\s*(\d+)\b', txt)
@@ -225,7 +225,7 @@ def dibujar_estanteria_svg(seccion, estanteria, nivel_y, pos_x, titulo_libro):
     if y_valido is not None and x_en_rango:
         svg += f'<div style="margin-top: 10px; font-size: 13px; color: var(--text-color, inherit);">📍 <b>Ubicación visual:</b> {titulo_libro} está en el marcador rojo (<b>Nivel Y={y_valido}, Posición X={x_texto}</b> en la Estantería #{estanteria}).</div>'
     else:
-        svg += '<div style="margin-top: 10px; font-size: 12px; color: #f59e0b;">⚠️ Coordenadas fuera de rango o no detectadas. Niveles válidos: <b>Y de 0 a 5</b>. Ejemplo: <code>(30.5, 5)</code> o <code>S:A E:3 X:30.5 Y:0</code></div>'
+        svg += '<div style="margin-top: 10px; font-size: 12px; color: #f59e0b;">⚠️ Coordenadas fuera de rango o no detectadas. Niveles válidos: <b>Y de 0 a 5</b>. Ejemplo: <code>(30.5, 5)</code> o <code>S:L-N E:3 X:30.5 Y:0</code></div>'
 
     svg += '</div>'
     return svg
@@ -289,7 +289,7 @@ with st.sidebar:
             materia = st.text_input("Materia")
             anio = st.text_input("Año")
             editorial = st.text_input("Editorial")
-            ubicacion = st.text_input("Ubicación", placeholder="Ej: S:A E:3 X:30.5 Y:0")
+            ubicacion = st.text_input("Ubicación", placeholder="Ej: S:L-N E:3 X:30.5 Y:0")
 
             submitted = st.form_submit_button("Registrar Libro")
 
